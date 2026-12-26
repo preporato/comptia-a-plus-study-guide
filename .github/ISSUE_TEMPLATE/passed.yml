@@ -1,0 +1,39 @@
+name: I passed!
+description: Add your name to PASSED.md.
+title: "[Passed] "
+labels: ["passed"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Congratulations! Fill this in, and we will add you to [PASSED.md](https://github.com/preporato/comptia-a-plus-study-guide/blob/main/PASSED.md).
+        Please do not write about questions from the real exam. CompTIA's candidate agreement does not allow it.
+  - type: input
+    id: name
+    attributes:
+      label: Name or GitHub handle to show
+    validations:
+      required: true
+  - type: dropdown
+    id: exam
+    attributes:
+      label: Exam
+      options:
+        - Core 1 (220-1201)
+        - Core 2 (220-1202)
+        - Both
+    validations:
+      required: true
+  - type: input
+    id: month
+    attributes:
+      label: Month passed
+      placeholder: "January 2027"
+    validations:
+      required: true
+  - type: textarea
+    id: tip
+    attributes:
+      label: One tip for the next person
+    validations:
+      required: true

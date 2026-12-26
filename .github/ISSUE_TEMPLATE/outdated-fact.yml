@@ -1,0 +1,38 @@
+name: Wrong or old fact
+description: Something in a guide, a cheat sheet or a practice question is wrong or old.
+title: "[Fix] "
+labels: ["content-fix"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for your help. Please do not write questions from the real exam here. CompTIA's candidate agreement does not allow it.
+  - type: dropdown
+    id: exam
+    attributes:
+      label: Which exam?
+      options:
+        - Core 1 (220-1201)
+        - Core 2 (220-1202)
+        - Both, or the first page
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where is it?
+      description: File and section, or the number of the question.
+      placeholder: "core-1/guide.md, 3.4 Storage"
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What does it say now, and what is correct?
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: A link to CompTIA or to the maker, if you have one.

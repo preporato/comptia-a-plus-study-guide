@@ -1,0 +1,473 @@
+{
+  "id": "core-2",
+  "code": "Core 2 (220-1202)",
+  "name": "CompTIA A+ Core 2 (220-1202)",
+  "cert_page": "https://preporato.com/certificates/a-plus-core-2",
+  "exam": {
+    "questions": 90,
+    "minutes": 90,
+    "pass": 700
+  },
+  "minutes": 30,
+  "domains": [
+    {
+      "id": "d1",
+      "name": "Operating Systems",
+      "weight": 28
+    },
+    {
+      "id": "d2",
+      "name": "Security",
+      "weight": 28
+    },
+    {
+      "id": "d3",
+      "name": "Software Troubleshooting",
+      "weight": 23
+    },
+    {
+      "id": "d4",
+      "name": "Operational Procedures",
+      "weight": 21
+    }
+  ],
+  "scenarios": [],
+  "questions": [
+    {
+      "domain": "d1",
+      "stem": "A user wants to put a 7 GB video on a new 128 GB stick. Windows says that the file is too large, although the stick is empty. The stick must also work on a Mac, in both directions. What should the technician do?",
+      "options": {
+        "a": "Format the stick with exFAT",
+        "b": "Format the stick with NTFS",
+        "c": "Format the stick with ext4",
+        "d": "Change the stick to MBR"
+      },
+      "answer": [
+        "a"
+      ],
+      "explanation": "The stick has FAT32, and one file can have only 4 GB there. {a} removes the limit, and Windows and macOS can both write to it. {b} allows large files, but a Mac only reads it without extra software. {c} is for Linux. {d} is a partition table and does not change the file limit."
+    },
+    {
+      "domain": "d1",
+      "stem": "A bakery bought a PC with Windows 11 Home. The accountant wants to connect to this PC with Remote Desktop from home. The files and programs must stay. What is the simplest solution?",
+      "options": {
+        "a": "Upgrade the PC to Pro with a product key",
+        "b": "Install Enterprise from a USB stick",
+        "c": "Open port 3389 in Windows 11 Home",
+        "d": "Create a second account for the accountant"
+      },
+      "answer": [
+        "a"
+      ],
+      "explanation": "Home cannot receive a Remote Desktop connection. {a} adds this function, and all files and programs stay. There is no direct way for {b}, so it needs a clean installation. {c} opens a port that no service answers. {d} gives a sign-in at the PC, but no remote connection."
+    },
+    {
+      "domain": "d1",
+      "stem": "Since last night, a scanner stops in the middle of each job. The user installed nothing, but Windows installed updates. Device Manager shows a new date for the scanner driver. What should the technician try first?",
+      "options": {
+        "a": "Roll back the driver",
+        "b": "Reinstall Windows",
+        "c": "Replace the scanner",
+        "d": "Edit the registry"
+      },
+      "answer": [
+        "a"
+      ],
+      "explanation": "The driver changed, and the fault began at the same time, so {a} is the smallest and most likely repair. {b} takes hours and is a last step. {c} costs money, and the scanner worked yesterday. {d} is risky and not necessary here."
+    },
+    {
+      "domain": "d1",
+      "stem": "A technician wants to know if a PC has lost its connection to the DNS server or to the full internet. The technician runs the two commands below. What does the result show?",
+      "options": {
+        "a": "Name resolution has a fault",
+        "b": "The gateway is switched off",
+        "c": "The network cable is broken",
+        "d": "The PC has no IP address"
+      },
+      "answer": [
+        "a"
+      ],
+      "explanation": "The PC reaches an address on the internet, so the connection is good. Only the name fails, so {a} is right. With {b}, {c} or {d}, the first command would fail too.",
+      "code": {
+        "lang": "text",
+        "text": "C:\\> ping 8.8.8.8\nReply from 8.8.8.8: bytes=32 time=14ms TTL=117\n\nC:\\> ping www.example.com\nPing request could not find host www.example.com."
+      }
+    },
+    {
+      "domain": "d1",
+      "stem": "After a power cut, a PC reports damaged Windows files. The disk itself has no errors. Which command compares the protected system files with good copies and repairs them?",
+      "options": {
+        "a": "`sfc /scannow`",
+        "b": "`chkdsk /r`",
+        "c": "`gpupdate /force`",
+        "d": "`diskpart`"
+      },
+      "answer": [
+        "a"
+      ],
+      "explanation": "{a} checks the protected Windows files and replaces the bad ones. {b} checks the disk and its sectors. {c} gets the company rules again. {d} changes partitions, and a mistake there can delete data."
+    },
+    {
+      "domain": "d1",
+      "stem": "On a Linux server, only the owner may change `prices.csv`. The members of the group `sales` may read it, and all other users must have no access. Which command is correct?",
+      "options": {
+        "a": "`chmod 640 prices.csv`",
+        "b": "`chmod 644 prices.csv`",
+        "c": "`chmod 460 prices.csv`",
+        "d": "`chown 640 prices.csv`"
+      },
+      "answer": [
+        "a"
+      ],
+      "explanation": "In {a}, 6 gives the owner read and write, 4 gives the group read, and 0 gives the others nothing. In {b}, the last 4 lets everyone read. {c} turns the first two around, so the group can write and the owner cannot. {d} changes the owner of a file and does not take a permission number for this."
+    },
+    {
+      "domain": "d1",
+      "stem": "A Mac user deleted a folder last Tuesday and emptied the Trash. The Mac makes backups to an external drive. Which tool brings the folder back?",
+      "options": {
+        "a": "Time Machine",
+        "b": "Mission Control",
+        "c": "Disk Utility",
+        "d": "Keychain Access"
+      },
+      "answer": [
+        "a"
+      ],
+      "explanation": "{a} keeps copies from earlier days and can restore the folder from before Tuesday. {b} shows open windows and desktops. {c} checks and formats drives. {d} keeps saved passwords."
+    },
+    {
+      "domain": "d1",
+      "stem": "A company must give 60 equal PCs the same Windows, the same settings and the same apps. The PCs are in the office on a fast network. Which TWO methods save the most work? (Select TWO)",
+      "options": {
+        "a": "Image deployment",
+        "b": "Network boot",
+        "c": "In-place upgrade",
+        "d": "Recovery partition",
+        "e": "Multiboot setup"
+      },
+      "answer": [
+        "a",
+        "b"
+      ],
+      "explanation": "{a} copies one prepared Windows with its apps to all PCs. {b} starts the PCs from the network, so nobody walks around with 60 sticks. {c} updates a Windows that is already there and adds no apps. {d} resets one PC to the state of its maker. {e} puts several systems on one PC."
+    },
+    {
+      "domain": "d2",
+      "stem": "At an office door, visitors often walk in behind an employee who used a badge. The company wants a solution that lets only one person through for each badge. What should it install?",
+      "options": {
+        "a": "An access control vestibule",
+        "b": "A row of steel bollards",
+        "c": "A magnetometer at the desk",
+        "d": "A brighter light at the door"
+      },
+      "answer": [
+        "a"
+      ],
+      "explanation": "{a} has two doors, and only one of them opens at a time, so a second person stays outside. {b} stops vehicles. {c} finds metal. {d} makes people easier to see, but it does not stop them."
+    },
+    {
+      "domain": "d2",
+      "stem": "A folder has these permissions for the group Interns: share permission Read, NTFS permission Modify. An intern opens the folder from a laptop over the network. What can the intern do?",
+      "options": {
+        "a": "Read the files only",
+        "b": "Read and change files",
+        "c": "Change the permissions",
+        "d": "Open nothing at all"
+      },
+      "answer": [
+        "a"
+      ],
+      "explanation": "Over the network, both permissions apply, and the stricter one wins. That is Read, so {a} is right. {b} would be true at the server itself, where only NTFS applies. {c} needs Full Control. {d} would need a missing permission or a Deny."
+    },
+    {
+      "domain": "d2",
+      "stem": "A law office uses one Wi-Fi password for 40 people. Each time somebody leaves, IT must change the password on every laptop and phone. What solves this problem for good?",
+      "options": {
+        "a": "WPA3-Enterprise with RADIUS",
+        "b": "WPA3-Personal with a longer key",
+        "c": "WPA2-Personal and a hidden SSID",
+        "d": "MAC filters on the access points"
+      },
+      "answer": [
+        "a"
+      ],
+      "explanation": "With {a}, each person signs in with an own account, and IT disables only the account of the person who leaves. {b} and {c} still have one password for everyone, and a hidden name is easy to find. {d} is much work, and an attacker can copy a MAC address."
+    },
+    {
+      "domain": "d2",
+      "stem": "A PC sends data to an unknown address at night. The antivirus examined all files and found nothing. A security tool shows that PowerShell runs a hidden command in memory. Which type of malware is this?",
+      "options": {
+        "a": "Fileless malware",
+        "b": "A boot sector virus",
+        "c": "An ordinary keylogger",
+        "d": "Potentially unwanted adware"
+      },
+      "answer": [
+        "a"
+      ],
+      "explanation": "{a} lives in memory and uses tools that belong to Windows, so a file scan finds nothing. {b} starts from the first sector of the disk, before Windows. {c} records keys. {d} shows ads and usually has normal files on the disk."
+    },
+    {
+      "domain": "d2",
+      "stem": "The accounting team gets a mail from the director's real mailbox. It asks for an urgent payment to a new bank account. The director did not write it. What is the attack, and what is the best protection?",
+      "options": {
+        "a": "Business email compromise: call the director before you pay",
+        "b": "Smishing: block all text messages on the company phones",
+        "c": "An evil twin: use the guest network for each bank payment",
+        "d": "A dictionary attack: ask for longer passwords every month"
+      },
+      "answer": [
+        "a"
+      ],
+      "explanation": "A stolen mailbox that asks for a payment is a business email compromise. A call on a known number stops it, so {a} is right. {b} uses text messages. {c} is a false Wi-Fi network. {d} guesses passwords from a list, and it does not describe this mail."
+    },
+    {
+      "domain": "d2",
+      "stem": "A technician found malware on a home PC and disconnected the PC from the network. According to the CompTIA removal steps, what comes next?",
+      "options": {
+        "a": "Disable System Restore",
+        "b": "Update the antivirus",
+        "c": "Reinstall Windows",
+        "d": "Educate the user"
+      },
+      "answer": [
+        "a"
+      ],
+      "explanation": "After the quarantine comes {a}, because restore points can hold a copy of the malware. {b} is step 5, after the start of the remediation. {c} is step 7, and only if the scan does not help. {d} is the last step."
+    },
+    {
+      "domain": "d2",
+      "stem": "A hospital replaces 30 laptops with SSDs. An outside company will destroy the drives, and the hospital must prove this later. Which TWO choices are correct? (Select TWO)",
+      "options": {
+        "a": "Shredding the drives",
+        "b": "A certificate of destruction",
+        "c": "Degaussing the drives",
+        "d": "A quick format of each drive",
+        "e": "A photo of the closed boxes"
+      },
+      "answer": [
+        "a",
+        "b"
+      ],
+      "explanation": "{a} destroys the chips of an SSD, and {b} is the proof for the hospital. {c} uses a magnet, and an SSD does not store data with magnetism. {d} leaves the data on the drive. {e} does not prove that anybody destroyed something."
+    },
+    {
+      "domain": "d2",
+      "stem": "A family's router still has the settings from the shop. Which change gives the most protection against a stranger who opens the settings page of the router?",
+      "options": {
+        "a": "Change the default admin password",
+        "b": "Switch off the broadcast of the SSID",
+        "c": "Set the 2.4 GHz channel to number 11",
+        "d": "Give the PCs static IP addresses"
+      },
+      "answer": [
+        "a"
+      ],
+      "explanation": "Default passwords are public, so {a} closes the settings page for strangers. {b} hides the name, but simple tools still find the network. {c} can reduce interference and has nothing to do with security. {d} changes addresses and stops nobody."
+    },
+    {
+      "domain": "d2",
+      "stem": "A user signs in to payroll with a password and a PIN. The security team says that this is not multifactor authentication. What should be added?",
+      "options": {
+        "a": "A code from an authenticator app",
+        "b": "A second password for payroll",
+        "c": "A longer PIN with eight digits",
+        "d": "A security question about a pet"
+      },
+      "answer": [
+        "a"
+      ],
+      "explanation": "Multifactor needs two different types of proof. {a} is something that the user has. A password, a PIN and an answer are all things that the user knows, so {b}, {c} and {d} stay with the same type."
+    },
+    {
+      "domain": "d3",
+      "stem": "A PC shows \"No operating system found\". It worked yesterday, and the user copied photos in the evening. What should the technician check first?",
+      "options": {
+        "a": "Whether a USB stick is in the PC",
+        "b": "Whether the monitor cable is loose",
+        "c": "Whether the PC is in the domain",
+        "d": "Whether the printer driver is new"
+      },
+      "answer": [
+        "a"
+      ],
+      "explanation": "The PC may try to start from the stick with the photos, so {a} is quick and likely. {b} would give no message at all. {c} matters after Windows starts. {d} cannot stop a PC before Windows."
+    },
+    {
+      "domain": "d3",
+      "stem": "After the installation of a new video driver, a PC shows a blue screen at each start. How can the technician remove the driver?",
+      "options": {
+        "a": "Start in Safe Mode and use Device Manager",
+        "b": "Start normally and use Disk Cleanup",
+        "c": "Reset the BIOS and use Event Viewer",
+        "d": "Start from the network and format drive C"
+      },
+      "answer": [
+        "a"
+      ],
+      "explanation": "Safe Mode loads only basic drivers, so the PC starts, and {a} can remove or roll back the bad one. In {b}, the normal start fails, and Disk Cleanup does not remove drivers. {c} does not change drivers. {d} deletes all files."
+    },
+    {
+      "domain": "d3",
+      "stem": "All users can sign in to the domain, except one. Her PC shows a clock that is 20 minutes slow. She types the correct password. What should the technician do?",
+      "options": {
+        "a": "Correct the time on her PC",
+        "b": "Reset her domain password twice",
+        "c": "Delete her local user profile",
+        "d": "Reinstall her network card"
+      },
+      "answer": [
+        "a"
+      ],
+      "explanation": "A Windows domain uses Kerberos, and it accepts a difference of 5 minutes at most. {a} repairs the sign-in. {b} does not help, because the password is correct. {c} deletes local data without a reason. {d} is wrong, because other network problems are not reported."
+    },
+    {
+      "domain": "d3",
+      "stem": "A phone loses half of its battery during the night, although nobody uses it. The battery is one year old. What should the technician look at first?",
+      "options": {
+        "a": "The list of battery use for each app",
+        "b": "The brightness of the lock screen",
+        "c": "The PIN length of the lock screen",
+        "d": "The version of the SIM card"
+      },
+      "answer": [
+        "a"
+      ],
+      "explanation": "{a} shows which app works in the background, for example one that reads the location all night. {b} matters only while the screen is on. {c} and {d} have no effect on the battery."
+    },
+    {
+      "domain": "d3",
+      "stem": "A user installed a free flashlight app from a web page. Now the phone is slow, shows ads, and sends much data at night. Which TWO actions belong to the repair? (Select TWO)",
+      "options": {
+        "a": "Remove the flashlight app",
+        "b": "Block apps from unknown sources",
+        "c": "Turn on the developer mode",
+        "d": "Buy a data plan with more gigabytes",
+        "e": "Give the app access to the location"
+      },
+      "answer": [
+        "a",
+        "b"
+      ],
+      "explanation": "{a} removes the likely cause, and {b} closes the way by which it came in. {c} opens more functions and makes the phone less safe. {d} pays for the data of the malware. {e} gives the bad app even more information."
+    },
+    {
+      "domain": "d3",
+      "stem": "A page fills the full screen of a PC, plays an alarm and shows a phone number of \"Windows support\". What should the user do first?",
+      "options": {
+        "a": "Close the browser",
+        "b": "Call the phone number",
+        "c": "Pay the small service fee",
+        "d": "Reinstall Windows now"
+      },
+      "answer": [
+        "a"
+      ],
+      "explanation": "This is a web page and not a message from Windows, which never shows a phone number. {a} ends it. {b} connects the user to the criminals. {c} gives them money and card data. {d} is far too much for a web page, although a scan afterward is a good idea."
+    },
+    {
+      "domain": "d3",
+      "stem": "A technician removed malware from a PC. Now no website opens in any browser, but `ping` to an internet address works. What should the technician check?",
+      "options": {
+        "a": "The proxy settings of the PC",
+        "b": "The battery of the motherboard",
+        "c": "The resolution of the monitor",
+        "d": "The size of the recovery partition"
+      },
+      "answer": [
+        "a"
+      ],
+      "explanation": "Malware often sends the browser through its own proxy. When the malware is gone, the setting stays and points to nothing, so {a} is right. A connection that answers `ping` is good. {b}, {c} and {d} have no effect on websites."
+    },
+    {
+      "domain": "d4",
+      "stem": "A full backup runs on Sunday night. An incremental backup runs every other night. The drive fails on Wednesday at noon. Which backups does the technician need for a full restore?",
+      "options": {
+        "a": "Sunday, Monday and Tuesday",
+        "b": "Only Sunday and Tuesday",
+        "c": "Only the one from Tuesday",
+        "d": "Only Monday and Tuesday"
+      },
+      "answer": [
+        "a"
+      ],
+      "explanation": "Each incremental backup has only the changes since the one before, so the technician needs the full backup and all later ones, which is {a}. {b} is correct for differential backups. {c} and {d} have no full backup, so most files would be missing."
+    },
+    {
+      "domain": "d4",
+      "stem": "A technician must install a security update on a server during the night. The maintenance window is from 1:00 to 5:00, and the rollback takes 90 minutes. At what time, at the latest, must the technician decide to go back?",
+      "options": {
+        "a": "3:30",
+        "b": "5:00",
+        "c": "1:30",
+        "d": "4:30"
+      },
+      "answer": [
+        "a"
+      ],
+      "explanation": "The rollback must also end inside the window. 5:00 minus 90 minutes is {a}. At {b}, the window is over. {c} is too early and leaves almost no time for the update. From {d}, the rollback would end at 6:00."
+    },
+    {
+      "domain": "d4",
+      "stem": "A technician finds illegal files on a company PC. The PC is on, and the user is not there. The policy names a responsible manager. Which TWO actions are correct? (Select TWO)",
+      "options": {
+        "a": "Inform the manager from the policy",
+        "b": "Write down who has the PC and when",
+        "c": "Delete the files so nobody can see them",
+        "d": "Restart the PC to stop open programs",
+        "e": "Ask the user about the files by chat"
+      },
+      "answer": [
+        "a",
+        "b"
+      ],
+      "explanation": "{a} follows the policy, and {b} starts the chain of custody. {c} destroys evidence. {d} empties the memory, which can hold evidence too. {e} warns the person, who could then delete more."
+    },
+    {
+      "domain": "d4",
+      "stem": "A customer shouts on the phone because her printer stopped for the third time this month. What is the best first reaction?",
+      "options": {
+        "a": "Listen, stay calm, and repeat the problem back to her",
+        "b": "Explain that other customers have worse problems",
+        "c": "Tell her that she uses the printer in a wrong way",
+        "d": "Transfer her to a colleague before she can finish"
+      },
+      "answer": [
+        "a"
+      ],
+      "explanation": "{a} shows that you take the problem seriously, and it checks that you understood it. {b} makes the problem small. {c} blames the customer. {d} means that she must tell the story a fourth time."
+    },
+    {
+      "domain": "d4",
+      "stem": "A colleague sends a script and says that it \"cleans old folders\". The script contains the line below. Backups of the folder `/data` are important. What happens when it runs?",
+      "options": {
+        "a": "It deletes `/data` and `/old`",
+        "b": "It deletes only `/data/old`",
+        "c": "It asks you before it deletes each file",
+        "d": "It moves the two folders to the trash"
+      },
+      "answer": [
+        "a"
+      ],
+      "explanation": "The space makes two separate folders, so {a} is right, and the important folder is lost. {b} would need `/data/old` without a space. {c} is wrong, because `-f` never asks. {d} does not exist here: `rm` has no trash folder.",
+      "code": {
+        "lang": "bash",
+        "text": "rm -rf /data /old"
+      }
+    },
+    {
+      "domain": "d4",
+      "stem": "An employee wants to use a public AI chatbot to write a summary of a customer contract. The company has no private AI tool. What should a technician advise?",
+      "options": {
+        "a": "Do not enter it, and check the company's AI policy",
+        "b": "Enter it, and delete the chat history afterward",
+        "c": "Enter it, but change the language of the text first",
+        "d": "Enter only the pages that contain the customer's data"
+      },
+      "answer": [
+        "a"
+      ],
+      "explanation": "A public tool can keep what you type, and the contract is confidential, so {a} is right. With {b}, the provider can still have a copy. In {c}, another language hides nothing. {d} sends exactly the data that needs protection."
+    }
+  ]
+}

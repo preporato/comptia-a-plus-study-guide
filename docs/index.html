@@ -1,0 +1,574 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>CompTIA A+ practice test: Core 1 (220-1201) and Core 2 (220-1202)</title>
+<meta name="description" content="Practice questions for CompTIA A+ Core 1 and Core 2, with explanations and a score for each exam domain. From the open-source CompTIA A+ study guide.">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Nunito:wght@700;800;900&display=swap">
+<style>
+:root {
+  --paper: #F4F4F4; --card: #FFFFFF; --ink: #1A1D1F; --graphite: #33383F; --slate: #676767; --line: #E3E3E3; --line-strong: #C9C9C9;
+  --blue: #2A85FF; --blue-deep: #0066F5; --blue-tint: #E8F3FF;
+  --cta: #2C2C2C; --cta-hover: #000000; --cta-text: #FFFFFF;
+  --ok: #2F7A3A; --ok-line: #83BF6E; --ok-tint: #EAFAE4;
+  --bad: #B42318; --bad-line: #FF6A55; --bad-tint: #FFECE8;
+  --flag: #FF6A55; --glow: #2A85FF;
+  --round: Nunito, ui-rounded, "SF Pro Rounded", system-ui, sans-serif;
+  --sans: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #101010; --card: #191919; --ink: #F1F1F1; --graphite: #D9D9D9; --slate: #A3A3A3; --line: #2C2C2E; --line-strong: #444448;
+    --blue-tint: #0F2440; --cta: #F1F1F1; --cta-hover: #FFFFFF; --cta-text: #101010;
+    --ok: #7DD27F; --ok-tint: #11291A; --bad: #FF8A7A; --bad-tint: #36160F;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.55 var(--sans); }
+a { color: var(--blue-deep); }
+@media (prefers-color-scheme: dark) { a { color: #6FB0FF; } }
+code { font-family: var(--mono); font-size: .86em; background: color-mix(in srgb, var(--ink) 7%, transparent); padding: .08em .35em; border-radius: 5px; overflow-wrap: anywhere; }
+:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
+.sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+
+.top { display: flex; align-items: center; justify-content: space-between; gap: 16px; max-width: 980px; margin: 0 auto; padding: 16px 20px; }
+.brand { font: 800 16px/1.2 var(--round); color: var(--ink); text-decoration: none; letter-spacing: -.005em; }
+.top-link { font: 600 14px/1.2 var(--sans); color: var(--graphite); text-decoration: none; white-space: nowrap; }
+.top-link:hover, .brand:hover { color: var(--blue-deep); }
+@media (max-width: 480px) { .top-link .long { display: none; } }
+main { max-width: 980px; margin: 0 auto; padding: 8px 20px 48px; }
+.narrow { max-width: 760px; margin: 0 auto; }
+footer { max-width: 980px; margin: 0 auto; padding: 24px 20px 40px; color: var(--slate); font-size: 13px; border-top: 1px solid var(--line); }
+footer a { color: inherit; }
+
+h1 { font: 900 clamp(28px, 5vw, 40px)/1.12 var(--round); letter-spacing: -.012em; margin: 24px 0 12px; }
+.lead { font-size: 18px; color: var(--graphite); max-width: 680px; margin: 0 0 28px; }
+.note { color: var(--slate); font-size: 14px; margin: 28px 0 0; }
+
+.grid { display: grid; grid-template-columns: 1fr; gap: 18px; }
+@media (min-width: 680px) { .grid { grid-template-columns: 1fr 1fr; } }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; overflow: hidden; display: flex; flex-direction: column; }
+.cover { position: relative; aspect-ratio: 16 / 6.4; display: flex; flex-direction: column; align-items: center; justify-content: center; color: #fff; background:
+  radial-gradient(60% 85% at 50% 100%, color-mix(in srgb, var(--glow) 38%, transparent), transparent 72%),
+  radial-gradient(circle at 1px 1px, rgba(255,255,255,.07) 1px, transparent 1.6px) 0 0 / 14px 14px,
+  linear-gradient(#17171A, #0B0B0C); }
+.cover b { font: 900 clamp(34px, 6vw, 46px)/1 var(--round); letter-spacing: -.01em; }
+.cover span { margin-top: 10px; font: 600 11px/1.3 var(--mono); letter-spacing: .22em; text-transform: uppercase; color: #A3CFFF; }
+.card-body { padding: 18px 20px 20px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+.card h2 { font: 700 17px/1.35 var(--sans); margin: 0; }
+.meta { margin: 0; color: var(--slate); font-size: 14px; }
+.best { margin: 2px 0 0; font: 700 13px/1.4 var(--round); color: var(--ok); }
+.row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: auto; padding-top: 12px; }
+
+.btn { appearance: none; border: 0; border-radius: 11px; min-height: 46px; padding: 0 18px; font: 600 15px/1 var(--sans); cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 8px; text-decoration: none; transition: background-color .15s, border-color .15s, color .15s; }
+.btn-dark { background: var(--cta); color: var(--cta-text); }
+.btn-dark:hover { background: var(--cta-hover); }
+.btn-ghost { background: transparent; color: var(--ink); border: 1.5px solid var(--line-strong); }
+.btn-ghost:hover { border-color: var(--graphite); }
+.btn[disabled] { opacity: .4; cursor: not-allowed; }
+.btn-grow { flex: 1 1 160px; }
+
+.qhead { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 12px 0 10px; font: 700 14px/1.2 var(--round); color: var(--graphite); }
+.qhead .mode { color: var(--slate); font-weight: 700; }
+.timer { font: 600 15px/1 var(--mono); padding: 7px 10px; border-radius: 8px; background: var(--card); border: 1px solid var(--line); }
+.timer.low { color: var(--bad); border-color: var(--bad-line); }
+.bar { height: 6px; border-radius: 3px; background: var(--line); overflow: hidden; }
+.bar > i { display: block; height: 100%; background: var(--blue); border-radius: 3px; }
+.scenario { margin: 22px 0 0; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; }
+.scenario summary { cursor: pointer; font: 800 14px/1.35 var(--round); }
+.scenario p { margin: 8px 0 0; color: var(--graphite); font-size: 15px; }
+.qlabel { margin: 26px 0 6px; font: 700 13px/1.4 var(--round); color: var(--slate); }
+.qlabel b { color: var(--ink); }
+.stem { font-size: 18px; line-height: 1.55; margin: 0 0 6px; font-weight: 500; }
+pre code { background: none; padding: 0; font-size: inherit; }
+pre { background: #0B0B0C; color: #E9E9E9; font: 500 13px/1.55 var(--mono); padding: 14px 16px; border-radius: 12px; overflow: auto; margin: 14px 0 6px; }
+.hint { font: 700 13px/1.4 var(--round); color: var(--blue-deep); margin: 10px 0 0; }
+@media (prefers-color-scheme: dark) { .hint { color: #6FB0FF; } }
+.opts { border: 0; margin: 14px 0 0; padding: 0; display: grid; gap: 10px; }
+.opt { position: relative; display: grid; grid-template-columns: 30px 1fr; gap: 12px; align-items: start; padding: 13px 15px; background: var(--card); border: 1.5px solid var(--line); border-radius: 13px; cursor: pointer; transition: border-color .12s, background-color .12s; }
+.opt:hover { border-color: var(--line-strong); }
+.opt input { position: absolute; opacity: 0; pointer-events: none; }
+.opt:focus-within { outline: 3px solid var(--blue); outline-offset: 2px; }
+.let { width: 30px; height: 30px; border-radius: 50%; border: 1.5px solid var(--line-strong); display: grid; place-items: center; font: 800 14px/1 var(--round); color: var(--graphite); }
+.multi .let { border-radius: 8px; }
+.txt { padding-top: 4px; }
+.opt.sel { border-color: var(--blue); background: var(--blue-tint); }
+.opt.sel .let { background: var(--blue); border-color: var(--blue); color: #fff; }
+.opt.right { border-color: var(--ok-line); background: var(--ok-tint); }
+.opt.right .let { background: var(--ok-line); border-color: var(--ok-line); color: #10240F; }
+.opt.wrong { border-color: var(--bad-line); background: var(--bad-tint); }
+.opt.wrong .let { background: var(--bad-line); border-color: var(--bad-line); color: #fff; }
+.opt.locked { cursor: default; }
+.feedback { margin: 18px 0 0; background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; }
+.feedback h3 { margin: 0 0 6px; font: 800 16px/1.3 var(--round); }
+.feedback h3.ok { color: var(--ok); }
+.feedback h3.bad { color: var(--bad); }
+.feedback p { margin: 0; color: var(--graphite); }
+.actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 22px 0 0; }
+.nav { margin: 26px 0 0; padding: 16px; background: var(--card); border: 1px solid var(--line); border-radius: 14px; }
+.nav p { margin: 0 0 10px; font: 700 13px/1.4 var(--round); color: var(--slate); }
+.dots { display: grid; grid-template-columns: repeat(auto-fill, minmax(38px, 1fr)); gap: 6px; }
+.dot { position: relative; height: 38px; border-radius: 9px; border: 1.5px solid var(--line-strong); background: transparent; color: var(--graphite); font: 700 13px/1 var(--round); cursor: pointer; }
+.dot.done { background: var(--graphite); border-color: var(--graphite); color: var(--card); }
+.dot.cur { border-color: var(--blue); box-shadow: 0 0 0 2px var(--blue) inset; }
+.dot.flagged::after { content: ""; position: absolute; top: 4px; right: 4px; width: 7px; height: 7px; border-radius: 50%; background: var(--flag); }
+
+.score { font: 900 clamp(44px, 9vw, 64px)/1 var(--round); letter-spacing: -.02em; margin: 18px 0 4px; }
+.score small { font-size: .42em; color: var(--slate); font-weight: 800; margin-left: 6px; letter-spacing: 0; }
+.sub { color: var(--graphite); margin: 0 0 4px; }
+.fine { color: var(--slate); font-size: 14px; margin: 0; }
+.panel { margin: 24px 0 0; background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 18px 18px 8px; }
+.panel h2 { font: 800 17px/1.3 var(--round); margin: 0 0 12px; }
+.drow { display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; padding: 10px 0; border-top: 1px solid var(--line); }
+.drow:first-of-type { border-top: 0; }
+.dname { font-weight: 600; font-size: 15px; }
+.dnum { font: 700 14px/1.4 var(--round); color: var(--graphite); text-align: right; }
+.drow .bar { grid-column: 1 / -1; height: 8px; }
+.drow .bar > i.good { background: var(--ok-line); }
+.drow .bar > i.weak { background: var(--bad-line); }
+.dmeta { grid-column: 1 / -1; font-size: 13px; color: var(--slate); }
+.cta { margin: 24px 0 0; border-radius: 18px; overflow: hidden; color: #fff; padding: 24px 22px; background:
+  radial-gradient(70% 120% at 85% 110%, color-mix(in srgb, var(--glow) 42%, transparent), transparent 70%),
+  radial-gradient(circle at 1px 1px, rgba(255,255,255,.07) 1px, transparent 1.6px) 0 0 / 14px 14px,
+  linear-gradient(#17171A, #0B0B0C); }
+.cta h2 { font: 900 22px/1.2 var(--round); margin: 0 0 8px; }
+.cta p { margin: 0 0 16px; color: #D6D6D6; max-width: 560px; }
+.cta .btn { background: #fff; color: #101010; }
+.cta .btn:hover { background: #EDEDED; }
+.review { margin: 24px 0 0; }
+.review-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.review-head h2 { font: 800 17px/1.3 var(--round); margin: 0; }
+.toggle { font-size: 14px; color: var(--graphite); display: inline-flex; gap: 8px; align-items: center; cursor: pointer; }
+.item { margin: 10px 0 0; background: var(--card); border: 1px solid var(--line); border-radius: 13px; }
+.item summary { list-style: none; cursor: pointer; padding: 13px 15px; display: grid; grid-template-columns: 26px 1fr; gap: 10px; align-items: start; }
+.item summary::-webkit-details-marker { display: none; }
+.mark { width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; font: 900 13px/1 var(--round); }
+.mark.ok { background: var(--ok-tint); color: var(--ok); }
+.mark.bad { background: var(--bad-tint); color: var(--bad); }
+.item .q { font-size: 15px; }
+.item .body { padding: 0 15px 15px 51px; }
+.item .opts { margin-top: 4px; }
+.item .opt { cursor: default; padding: 10px 12px; }
+.item .exp { margin: 12px 0 0; color: var(--graphite); }
+.yours { font: 700 13px/1.4 var(--round); color: var(--slate); margin: 0 0 8px; }
+@media (max-width: 520px) {
+  .item .body { padding-left: 15px; }
+  .stem { font-size: 17px; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="./">CompTIA A+ study guide</a>
+  <a class="top-link" id="top-link" href="https://github.com/preporato/comptia-a-plus-study-guide">GitHub</a>
+</header>
+<main id="app" aria-live="polite"></main>
+<footer>
+  Questions from the open-source <a href="https://github.com/preporato/comptia-a-plus-study-guide">CompTIA A+ study guide</a> (MIT license). We wrote them for practice, and they are not from the real exam.
+  Maintained by <a href="https://preporato.com">Preporato</a>. Not affiliated with CompTIA. CompTIA and A+ are trademarks of CompTIA, Inc.
+</footer>
+<script id="banks" type="application/json">[{"id":"core-1","code":"Core 1 (220-1201)","name":"CompTIA A+ Core 1 (220-1201)","certPage":"https://preporato.com/certificates/a-plus-core-1","guide":"https://github.com/preporato/comptia-a-plus-study-guide/blob/main/core-1/guide.md","exam":{"questions":90,"minutes":90,"pass":675},"minutes":30,"domains":[{"id":"d1","name":"Mobile Devices","weight":13,"guide":"https://github.com/preporato/comptia-a-plus-study-guide/blob/main/core-1/guide.md#domain-1-mobile-devices-13"},{"id":"d2","name":"Networking","weight":23,"guide":"https://github.com/preporato/comptia-a-plus-study-guide/blob/main/core-1/guide.md#domain-2-networking-23"},{"id":"d3","name":"Hardware","weight":25,"guide":"https://github.com/preporato/comptia-a-plus-study-guide/blob/main/core-1/guide.md#domain-3-hardware-25"},{"id":"d4","name":"Virtualization and Cloud Computing","weight":11,"guide":"https://github.com/preporato/comptia-a-plus-study-guide/blob/main/core-1/guide.md#domain-4-virtualization-and-cloud-computing-11"},{"id":"d5","name":"Hardware and Network Troubleshooting","weight":28,"guide":"https://github.com/preporato/comptia-a-plus-study-guide/blob/main/core-1/guide.md#domain-5-hardware-and-network-troubleshooting-28"}],"scenarios":[],"questions":[{"n":1,"domain":"d1","scenario":null,"stem":"A technician replaced the cracked lid of a laptop. The laptop now finds the Wi-Fi only when it stands next to the access point. The same wireless card worked well before the repair. What should the technician check first?","code":null,"options":[{"letter":"A","text":"The driver version of the wireless card"},{"letter":"B","text":"The channel width of the access point"},{"letter":"C","text":"The airplane mode switch of the laptop"},{"letter":"D","text":"The antenna wires on the wireless card"}],"answer":["D"],"explanation":"The antennas are in the lid, and their wires go to the card. They are easy to leave loose after a lid repair, so D is right. A did not change during the repair. B would hurt all devices in the room. With C on, the laptop would find no network at all."},{"n":2,"domain":"d1","scenario":null,"stem":"A sales employee has one USB-C laptop. At the desk, one cable must charge the laptop and connect two monitors, a wired network and a keyboard. Which accessory fits best?","code":null,"options":[{"letter":"A","text":"A Bluetooth multipoint adapter"},{"letter":"B","text":"A powered docking station"},{"letter":"C","text":"An unpowered card reader"},{"letter":"D","text":"A four-port USB 2.0 hub"}],"answer":["B"],"explanation":"B has its own power supply, so it can charge the laptop and run monitors and a network port over one cable. D has no video outputs and no network port. C only reads memory cards. A connects wireless devices, but it cannot charge a laptop or run monitors."},{"n":3,"domain":"d1","scenario":null,"stem":"An employee wants to read company mail on a private phone. The company must be able to remove its data when the employee leaves, and it must not touch the private photos. Which solution is best?","code":null,"options":[{"letter":"A","text":"A full remote wipe on the last day"},{"letter":"B","text":"A forwarding rule to private mail"},{"letter":"C","text":"A managed work profile through MDM"},{"letter":"D","text":"A shared mailbox with one password"}],"answer":["C"],"explanation":"C keeps work apps and data in a separate area, and the company can delete only that area. B moves company mail to a place that the company cannot control. A also erases the photos. D gives no control over the phone, and nobody can see who used the password."},{"n":4,"domain":"d1","scenario":null,"stem":"A user tries to connect a new Bluetooth headset to a tablet. The headset is charged and switched on. Bluetooth is on in the tablet, but the headset is not in the list. What should the user do next?","code":null,"options":[{"letter":"A","text":"Put the headset in pairing mode"},{"letter":"B","text":"Enter 0000 in the Wi-Fi password field"},{"letter":"C","text":"Reset the tablet's network settings"},{"letter":"D","text":"Turn off the tablet's location services"}],"answer":["A"],"explanation":"A Bluetooth accessory is visible to new devices only in pairing mode, so A is the next step. C deletes saved networks and is too much for this problem. B mixes two things: a PIN such as 0000 is for the pairing itself, after the headset is in the list. D has no effect on a headset."},{"n":5,"domain":"d2","scenario":null,"stem":"A new firewall is in place. Users can open web pages and send mail, but the mail app on their PCs shows no new messages. All phones and PCs of a user must show the same mailbox. Which port must the technician open?","code":null,"options":[{"letter":"A","text":"389"},{"letter":"B","text":"110"},{"letter":"C","text":"25"},{"letter":"D","text":"143"}],"answer":["D"],"explanation":"IMAP uses port D. It receives mail and leaves it on the server, so all devices show the same mailbox. B is POP3, which usually moves the mail to one device. C is SMTP, and sending already works. A is LDAP, the company directory."},{"n":6,"domain":"d2","scenario":null,"stem":"A clinic installs three access points on one floor, all with 2.4 GHz radios. Each access point can hear the other two. Which channel plan causes the least interference?","code":null,"options":[{"letter":"A","text":"1, 3 and 5 at 40 MHz"},{"letter":"B","text":"1, 6 and 11 at 20 MHz"},{"letter":"C","text":"1, 4 and 8 at 20 MHz"},{"letter":"D","text":"6, 6 and 6 at 40 MHz"}],"answer":["B"],"explanation":"At 2.4 GHz only channels 1, 6 and 11 do not overlap, and only with a width of 20 MHz, so B is right. In C, neighbors such as 1 and 4 overlap. In D, all three share the same channel, and 40 MHz covers most of the band. A overlaps almost completely."},{"n":7,"domain":"d2","scenario":null,"stem":"A printer gets a different IP address after each long weekend, and then users cannot print. The administrator wants the printer to stay on DHCP and always get the same address. What should the administrator configure?","code":null,"options":[{"letter":"A","text":"An exclusion for the printer's IP address"},{"letter":"B","text":"A static address in the printer's menu"},{"letter":"C","text":"A reservation for the printer's MAC address"},{"letter":"D","text":"A shorter lease time for the full scope"}],"answer":["C"],"explanation":"With C, the DHCP server gives this printer the same address each time. A tells the server never to give that address, so the printer would get another one. D makes the problem more frequent. B works too, but then the printer is no longer on DHCP."},{"n":8,"domain":"d2","scenario":null,"stem":"A company moved its mail to a cloud provider. Other companies now mark its messages as spam. Which DNS record type holds the list of servers that may send mail for the domain?","code":null,"options":[{"letter":"A","text":"TXT"},{"letter":"B","text":"CNAME"},{"letter":"C","text":"MX"},{"letter":"D","text":"AAAA"}],"answer":["A"],"explanation":"SPF is the list of allowed senders, and it is stored in a A record. B is an alias for another name. D holds an IPv6 address. C names the server that receives mail for the domain, and it says nothing about who may send."},{"n":9,"domain":"d2","scenario":null,"stem":"A new ceiling access point needs 25 W. The switch in the cabinet has no Power over Ethernet, and there is no power socket on the ceiling. Which solution costs the least work?","code":null,"options":[{"letter":"A","text":"A longer patch cable to the ceiling"},{"letter":"B","text":"An 802.3at injector in the cabinet"},{"letter":"C","text":"A media converter at the access point"},{"letter":"D","text":"An 802.3af injector in the cabinet"}],"answer":["B"],"explanation":"B adds up to 30 W to the network cable, enough for 25 W, and the old switch stays. D gives only 15.4 W. A carries no power if nothing puts power into it. C changes between copper and fiber and needs power itself."},{"n":10,"domain":"d2","scenario":null,"stem":"A PC cannot open any website. The technician runs a command and sees the output below. What does the address tell the technician?","code":{"lang":"text","text":"Ethernet adapter Ethernet:\n   IPv4 Address. . . . . : 169.254.83.107\n   Subnet Mask . . . . . : 255.255.0.0\n   Default Gateway . . . :"},"options":[{"letter":"A","text":"The PC uses a wrong DNS server address"},{"letter":"B","text":"The PC has a public address by mistake"},{"letter":"C","text":"The router blocks the PC with a firewall"},{"letter":"D","text":"The PC got no answer from a DHCP server"}],"answer":["D"],"explanation":"Windows gives itself an address that starts with 169.254 when no DHCP server answers, so D is right. With A, the PC would have a normal address and only names would fail. With C, the address would be normal too. B is wrong, because 169.254 addresses are never used on the internet."},{"n":11,"domain":"d2","scenario":null,"stem":"A technician must find both ends of one unlabeled cable among 60 cables in a ceiling, then attach a new RJ45 plug to it. Which TWO tools does the technician need? (Select TWO)","code":null,"options":[{"letter":"A","text":"Wi-Fi analyzer"},{"letter":"B","text":"Toner probe"},{"letter":"C","text":"Punchdown tool"},{"letter":"D","text":"Loopback plug"},{"letter":"E","text":"Crimper"}],"answer":["B","E"],"explanation":"B sends a tone into one end and finds it at the other end. E presses the plug onto the cable. C is for patch panels and wall sockets, which have no plug. D tests a network port. A shows wireless networks and cannot find a cable."},{"n":12,"domain":"d3","scenario":null,"stem":"A designer needs a monitor on which colors look correct, also for a customer who looks from the side. Speed is not important. Which panel type should a technician recommend first?","code":null,"options":[{"letter":"A","text":"CCFL"},{"letter":"B","text":"TN"},{"letter":"C","text":"IPS"},{"letter":"D","text":"VA"}],"answer":["C"],"explanation":"C panels have correct colors and keep them when you look from the side. B panels are fast and cheap, but colors change with the angle. D panels have the best contrast of the LCD types and change a little from the side. A is a type of lamp behind old LCD panels."},{"n":13,"domain":"d3","scenario":null,"stem":"A user bought a cable with a USB-C plug on both ends. It charges the laptop, but the external monitor stays black. The same port and monitor work with a cable from a colleague. What is the most likely cause?","code":null,"options":[{"letter":"A","text":"The new cable has no wires for video"},{"letter":"B","text":"The monitor needs a new power supply"},{"letter":"C","text":"The USB-C port of the laptop is broken"},{"letter":"D","text":"The laptop needs a higher resolution"}],"answer":["A"],"explanation":"USB-C is only the shape of the plug. Some cables carry only power and slow data, so A fits. D cannot make a monitor black when another cable works. B and C are not possible, because the same monitor and port work with the other cable."},{"n":14,"domain":"d3","scenario":null,"stem":"A technician installs two equal memory modules in a board with four slots. The slots have the names A1, A2, B1 and B2, and the PC must use dual channel. The manual recommends the second slot of each channel. Which slots are correct?","code":null,"options":[{"letter":"A","text":"A1 and B2"},{"letter":"B","text":"B1 and B2"},{"letter":"C","text":"A2 and B2"},{"letter":"D","text":"A1 and A2"}],"answer":["C"],"explanation":"The letters are the channels, and the second slot of each channel is number 2, so C is right. B and D put both modules in one channel. A uses two channels, but A1 is the first slot, which this manual does not recommend."},{"n":15,"domain":"d3","scenario":null,"stem":"A file server has four drives of 4 TB. The owner wants to lose no data when any two drives fail at the same time. Which RAID level fits, and how much space can the owner use?","code":null,"options":[{"letter":"A","text":"RAID 5 with 12 TB"},{"letter":"B","text":"RAID 6 with 8 TB"},{"letter":"C","text":"RAID 0 with 16 TB"},{"letter":"D","text":"RAID 10 with 8 TB"}],"answer":["B"],"explanation":"B survives any two failed drives, and two of the four drives are used for parity. A survives only one. D survives two failures only if they are in different mirrors, so \"any two\" is not safe. C loses all data with the first failure."},{"n":16,"domain":"d3","scenario":null,"stem":"A laptop has one M.2 slot. The manual says that the slot supports \"PCIe only\". A user puts in an M.2 SATA SSD, and the drive does not appear in the UEFI. What should the technician do?","code":null,"options":[{"letter":"A","text":"Connect a SATA power cable"},{"letter":"B","text":"Change the file system to exFAT"},{"letter":"C","text":"Enable Secure Boot in the UEFI"},{"letter":"D","text":"Install an M.2 NVMe SSD"}],"answer":["D"],"explanation":"M.2 is only the shape. This slot speaks PCIe, so it needs an NVMe drive, which is D. B is not possible on a drive that the PC cannot see. A does not exist for M.2 drives, because they get power from the slot. C checks startup software and does not change the slot."},{"n":17,"domain":"d3","scenario":null,"stem":"A gamer adds a video card with one 8-pin power plug. The PC starts, but it switches off each time a game loads. Without the card, the PC is stable. What should the technician check first?","code":null,"options":[{"letter":"A","text":"The wattage of the power supply"},{"letter":"B","text":"The size of the paging file"},{"letter":"C","text":"The speed of the case fans"},{"letter":"D","text":"The refresh rate of the monitor"}],"answer":["A"],"explanation":"A video card needs the most power when a game loads. If the supply is too weak, the PC switches off, so A comes first. C would show as slow overheating over some minutes. D changes the picture and does not switch a PC off. B is about memory on the drive."},{"n":18,"domain":"d3","scenario":null,"stem":"A company wants PCs that start only trusted software, and it wants to keep encryption keys in a chip inside each PC. Which TWO UEFI features should the technician enable? (Select TWO)","code":null,"options":[{"letter":"A","text":"Hyper-Threading"},{"letter":"B","text":"TPM"},{"letter":"C","text":"Wake on LAN"},{"letter":"D","text":"Secure Boot"},{"letter":"E","text":"Boot password"}],"answer":["B","D"],"explanation":"D checks the signature of the startup software. B is the chip that keeps keys, for example for BitLocker. C starts a PC over the network. A lets one processor core do two jobs. E asks for a password at the start, but it does not check software or keep keys."},{"n":19,"domain":"d3","scenario":null,"stem":"A print shop has a new printer that understands PostScript and PCL. The designers say that logos and thin lines look different from the file. The office uses the PCL driver. What should the technician do first?","code":null,"options":[{"letter":"A","text":"Move the printer to a print server"},{"letter":"B","text":"Replace the drum and the toner"},{"letter":"C","text":"Install the PostScript driver"},{"letter":"D","text":"Enable duplex in the driver settings"}],"answer":["C"],"explanation":"PostScript describes graphics exactly, so design work usually prints better with it, and C costs nothing. B helps with lines, spots or pale pages, and there are none. D prints on both sides. A changes how the users share the printer and not how it draws."},{"n":20,"domain":"d4","scenario":null,"stem":"A developer has a laptop with Windows 11 and wants to try a program from an unknown source. The laptop must return to its old state in seconds after the test. Which solution fits best?","code":null,"options":[{"letter":"A","text":"A container on the server"},{"letter":"B","text":"A VM with a snapshot"},{"letter":"C","text":"A new partition with GPT"},{"letter":"D","text":"A second user account"}],"answer":["B"],"explanation":"B keeps the program inside the virtual machine, and the snapshot brings the old state back in seconds. With D, the program still runs on the real system. A shares the kernel of its host, and it does not give a separate Windows desktop. C needs a full second installation."},{"n":21,"domain":"d4","scenario":null,"stem":"A small company wants to publish its own web application. It has two programmers and no administrator, and it does not want to install or update any operating system. Which cloud model fits?","code":null,"options":[{"letter":"A","text":"PaaS"},{"letter":"B","text":"IaaS"},{"letter":"C","text":"SaaS"},{"letter":"D","text":"VDI"}],"answer":["A"],"explanation":"With A, the company brings its code, and the provider looks after the servers and the operating system. C is a finished app from somebody else. With B, the company must update the operating system itself. D gives users a full desktop from a server."},{"n":22,"domain":"d4","scenario":null,"stem":"A shop pays a cloud provider for each hour that a server runs. Before a sale the number of servers grows by itself, and after the sale it falls again. Which TWO cloud terms does this describe? (Select TWO)","code":null,"options":[{"letter":"A","text":"Metered utilization"},{"letter":"B","text":"Multitenancy"},{"letter":"C","text":"Elasticity"},{"letter":"D","text":"File synchronization"},{"letter":"E","text":"Community cloud"}],"answer":["A","C"],"explanation":"The number of servers follows the demand, which is C. The shop pays for the hours that it uses, which is A. B means that several customers share one system. E is a cloud for organizations with the same needs. D keeps files equal on several devices."},{"n":23,"domain":"d5","scenario":null,"stem":"A PC runs well for ten minutes, then the fan becomes loud, the programs become slow, and the PC switches off. After a break it starts again. What is the most likely cause?","code":null,"options":[{"letter":"A","text":"A swollen network cable plug"},{"letter":"B","text":"A wrong boot order in the BIOS"},{"letter":"C","text":"An empty battery on the board"},{"letter":"D","text":"Dust in the processor cooler"}],"answer":["D"],"explanation":"A processor that gets too hot first becomes slow and then switches the PC off. D is a typical reason. A only affects the network. C makes the date and time wrong. With B, the PC would not find its operating system at the start."},{"n":24,"domain":"d5","scenario":null,"stem":"A desktop PC shows the date January 1 of an old year after each night without power. The user corrects it every morning, and websites show certificate errors until then. What should the technician replace?","code":null,"options":[{"letter":"A","text":"The power supply"},{"letter":"B","text":"The CR2032 battery"},{"letter":"C","text":"The SATA data cable"},{"letter":"D","text":"The memory module"}],"answer":["B"],"explanation":"B keeps the clock and the settings while the PC has no power. When it is empty, the date goes back, and certificates look invalid. A would cause power problems. D would cause crashes or beeps. C would make a drive disappear."},{"n":25,"domain":"d5","scenario":null,"stem":"A user hears a regular click from an old hard drive. Large files open slowly, but the user can still see all folders. There is no backup. What should the technician do first?","code":null,"options":[{"letter":"A","text":"Run a full format"},{"letter":"B","text":"Update the BIOS"},{"letter":"C","text":"Copy the important files"},{"letter":"D","text":"Defragment the drive"}],"answer":["C"],"explanation":"A clicking drive can stop at any moment, so C comes before any repair. D makes the weak drive work hard for hours. A deletes the files that the user needs. B cannot repair a mechanical fault."},{"n":26,"domain":"d5","scenario":null,"stem":"The picture on a monitor flashes and looks blue-green. The technician opens the monitor's own menu, and the menu is steady with normal white. What should the technician do next?","code":null,"options":[{"letter":"A","text":"Check the video cable and its plugs"},{"letter":"B","text":"Replace the backlight of the monitor"},{"letter":"C","text":"Lower the brightness in the menu"},{"letter":"D","text":"Send the monitor back to the maker"}],"answer":["A"],"explanation":"The monitor makes its menu without the PC. The menu is good, so the monitor is good, and the fault is before it. A is the simple first check. B and D repair a part that works. C changes only the light."},{"n":27,"domain":"d5","scenario":null,"stem":"A customer brings a phone. The screen lifts at one side, and the back has a gap. The phone still works. What should the technician do?","code":null,"options":[{"letter":"A","text":"Put it in the freezer for a short time to cool"},{"letter":"B","text":"Charge it to 100% and test the battery health"},{"letter":"C","text":"Press the screen down and glue it to the frame"},{"letter":"D","text":"Switch it off and treat it as a swollen battery"}],"answer":["D"],"explanation":"A lifted screen with a gap is a sign of a swollen battery, which can catch fire, so D is right. C presses on the battery. B makes the danger larger. A brings water into the phone and does not make the battery safe."},{"n":28,"domain":"d5","scenario":null,"stem":"Video calls in one office sound broken, although the internet speed test is good. A network test shows an average delay of 30 ms that jumps between 5 and 180 ms. What is the problem, and what helps?","code":null,"options":[{"letter":"A","text":"Attenuation: use a longer patch cable"},{"letter":"B","text":"Port flapping: change the DNS server"},{"letter":"C","text":"Jitter: give voice priority with QoS"},{"letter":"D","text":"Low bandwidth: buy a faster line"}],"answer":["C"],"explanation":"The delay changes all the time. This is jitter, and voice priority makes the flow even, so C is right. D does not agree with the good speed test. In B, port flapping means that a link goes up and down, and DNS has no effect on it. A makes a weak signal weaker."},{"n":29,"domain":"d5","scenario":null,"stem":"A laser printer makes a small black spot on each page, always with the same distance between the spots. Pages from the printer's own menu have the spots too. What is the most likely cause?","code":null,"options":[{"letter":"A","text":"A frozen Print Spooler"},{"letter":"B","text":"A damaged drum or roller"},{"letter":"C","text":"An empty toner cartridge"},{"letter":"D","text":"A wrong printer driver"}],"answer":["B"],"explanation":"A round part touches the paper again and again, so damage on it repeats at the same distance. B is right. D gives strange characters. A stops all jobs. C makes the pages pale. The printer's own page also clears A and D, because it does not come from a PC."},{"n":30,"domain":"d5","scenario":null,"stem":"A RAID 5 array with four drives sounds an alarm, and one drive light is orange. Users can still open all files. Which TWO actions should the technician take? (Select TWO)","code":null,"options":[{"letter":"A","text":"Wait until a second drive shows an alarm"},{"letter":"B","text":"Delete the array and create a new one"},{"letter":"C","text":"Check that a current backup exists"},{"letter":"D","text":"Replace the failed drive and let it rebuild"},{"letter":"E","text":"Move the good drives to a different order"}],"answer":["C","D"],"explanation":"The array works, but it has no protection now. C protects the data if something goes wrong in the rebuild, and D brings the protection back. B deletes all files. With A, the second failure loses everything. E can make the array unreadable and repairs nothing."}]},{"id":"core-2","code":"Core 2 (220-1202)","name":"CompTIA A+ Core 2 (220-1202)","certPage":"https://preporato.com/certificates/a-plus-core-2","guide":"https://github.com/preporato/comptia-a-plus-study-guide/blob/main/core-2/guide.md","exam":{"questions":90,"minutes":90,"pass":700},"minutes":30,"domains":[{"id":"d1","name":"Operating Systems","weight":28,"guide":"https://github.com/preporato/comptia-a-plus-study-guide/blob/main/core-2/guide.md#domain-1-operating-systems-28"},{"id":"d2","name":"Security","weight":28,"guide":"https://github.com/preporato/comptia-a-plus-study-guide/blob/main/core-2/guide.md#domain-2-security-28"},{"id":"d3","name":"Software Troubleshooting","weight":23,"guide":"https://github.com/preporato/comptia-a-plus-study-guide/blob/main/core-2/guide.md#domain-3-software-troubleshooting-23"},{"id":"d4","name":"Operational Procedures","weight":21,"guide":"https://github.com/preporato/comptia-a-plus-study-guide/blob/main/core-2/guide.md#domain-4-operational-procedures-21"}],"scenarios":[],"questions":[{"n":1,"domain":"d1","scenario":null,"stem":"A user wants to put a 7 GB video on a new 128 GB stick. Windows says that the file is too large, although the stick is empty. The stick must also work on a Mac, in both directions. What should the technician do?","code":null,"options":[{"letter":"A","text":"Format the stick with NTFS"},{"letter":"B","text":"Change the stick to MBR"},{"letter":"C","text":"Format the stick with exFAT"},{"letter":"D","text":"Format the stick with ext4"}],"answer":["C"],"explanation":"The stick has FAT32, and one file can have only 4 GB there. C removes the limit, and Windows and macOS can both write to it. A allows large files, but a Mac only reads it without extra software. D is for Linux. B is a partition table and does not change the file limit."},{"n":2,"domain":"d1","scenario":null,"stem":"A bakery bought a PC with Windows 11 Home. The accountant wants to connect to this PC with Remote Desktop from home. The files and programs must stay. What is the simplest solution?","code":null,"options":[{"letter":"A","text":"Install Enterprise from a USB stick"},{"letter":"B","text":"Open port 3389 in Windows 11 Home"},{"letter":"C","text":"Create a second account for the accountant"},{"letter":"D","text":"Upgrade the PC to Pro with a product key"}],"answer":["D"],"explanation":"Home cannot receive a Remote Desktop connection. D adds this function, and all files and programs stay. There is no direct way for A, so it needs a clean installation. B opens a port that no service answers. C gives a sign-in at the PC, but no remote connection."},{"n":3,"domain":"d1","scenario":null,"stem":"Since last night, a scanner stops in the middle of each job. The user installed nothing, but Windows installed updates. Device Manager shows a new date for the scanner driver. What should the technician try first?","code":null,"options":[{"letter":"A","text":"Roll back the driver"},{"letter":"B","text":"Edit the registry"},{"letter":"C","text":"Reinstall Windows"},{"letter":"D","text":"Replace the scanner"}],"answer":["A"],"explanation":"The driver changed, and the fault began at the same time, so A is the smallest and most likely repair. C takes hours and is a last step. D costs money, and the scanner worked yesterday. B is risky and not necessary here."},{"n":4,"domain":"d1","scenario":null,"stem":"A technician wants to know if a PC has lost its connection to the DNS server or to the full internet. The technician runs the two commands below. What does the result show?","code":{"lang":"text","text":"C:\\> ping 8.8.8.8\nReply from 8.8.8.8: bytes=32 time=14ms TTL=117\n\nC:\\> ping www.example.com\nPing request could not find host www.example.com."},"options":[{"letter":"A","text":"The PC has no IP address"},{"letter":"B","text":"Name resolution has a fault"},{"letter":"C","text":"The gateway is switched off"},{"letter":"D","text":"The network cable is broken"}],"answer":["B"],"explanation":"The PC reaches an address on the internet, so the connection is good. Only the name fails, so B is right. With A, C or D, the first command would fail too."},{"n":5,"domain":"d1","scenario":null,"stem":"After a power cut, a PC reports damaged Windows files. The disk itself has no errors. Which command compares the protected system files with good copies and repairs them?","code":null,"options":[{"letter":"A","text":"`diskpart`"},{"letter":"B","text":"`sfc /scannow`"},{"letter":"C","text":"`chkdsk /r`"},{"letter":"D","text":"`gpupdate /force`"}],"answer":["B"],"explanation":"B checks the protected Windows files and replaces the bad ones. C checks the disk and its sectors. D gets the company rules again. A changes partitions, and a mistake there can delete data."},{"n":6,"domain":"d1","scenario":null,"stem":"On a Linux server, only the owner may change `prices.csv`. The members of the group `sales` may read it, and all other users must have no access. Which command is correct?","code":null,"options":[{"letter":"A","text":"`chmod 460 prices.csv`"},{"letter":"B","text":"`chmod 644 prices.csv`"},{"letter":"C","text":"`chown 640 prices.csv`"},{"letter":"D","text":"`chmod 640 prices.csv`"}],"answer":["D"],"explanation":"In D, 6 gives the owner read and write, 4 gives the group read, and 0 gives the others nothing. In B, the last 4 lets everyone read. A turns the first two around, so the group can write and the owner cannot. C changes the owner of a file and does not take a permission number for this."},{"n":7,"domain":"d1","scenario":null,"stem":"A Mac user deleted a folder last Tuesday and emptied the Trash. The Mac makes backups to an external drive. Which tool brings the folder back?","code":null,"options":[{"letter":"A","text":"Time Machine"},{"letter":"B","text":"Mission Control"},{"letter":"C","text":"Disk Utility"},{"letter":"D","text":"Keychain Access"}],"answer":["A"],"explanation":"A keeps copies from earlier days and can restore the folder from before Tuesday. B shows open windows and desktops. C checks and formats drives. D keeps saved passwords."},{"n":8,"domain":"d1","scenario":null,"stem":"A company must give 60 equal PCs the same Windows, the same settings and the same apps. The PCs are in the office on a fast network. Which TWO methods save the most work? (Select TWO)","code":null,"options":[{"letter":"A","text":"Multiboot setup"},{"letter":"B","text":"Recovery partition"},{"letter":"C","text":"Network boot"},{"letter":"D","text":"In-place upgrade"},{"letter":"E","text":"Image deployment"}],"answer":["C","E"],"explanation":"E copies one prepared Windows with its apps to all PCs. C starts the PCs from the network, so nobody walks around with 60 sticks. D updates a Windows that is already there and adds no apps. B resets one PC to the state of its maker. A puts several systems on one PC."},{"n":9,"domain":"d2","scenario":null,"stem":"At an office door, visitors often walk in behind an employee who used a badge. The company wants a solution that lets only one person through for each badge. What should it install?","code":null,"options":[{"letter":"A","text":"A magnetometer at the desk"},{"letter":"B","text":"A row of steel bollards"},{"letter":"C","text":"An access control vestibule"},{"letter":"D","text":"A brighter light at the door"}],"answer":["C"],"explanation":"C has two doors, and only one of them opens at a time, so a second person stays outside. B stops vehicles. A finds metal. D makes people easier to see, but it does not stop them."},{"n":10,"domain":"d2","scenario":null,"stem":"A folder has these permissions for the group Interns: share permission Read, NTFS permission Modify. An intern opens the folder from a laptop over the network. What can the intern do?","code":null,"options":[{"letter":"A","text":"Open nothing at all"},{"letter":"B","text":"Read the files only"},{"letter":"C","text":"Change the permissions"},{"letter":"D","text":"Read and change files"}],"answer":["B"],"explanation":"Over the network, both permissions apply, and the stricter one wins. That is Read, so B is right. D would be true at the server itself, where only NTFS applies. C needs Full Control. A would need a missing permission or a Deny."},{"n":11,"domain":"d2","scenario":null,"stem":"A law office uses one Wi-Fi password for 40 people. Each time somebody leaves, IT must change the password on every laptop and phone. What solves this problem for good?","code":null,"options":[{"letter":"A","text":"WPA3-Enterprise with RADIUS"},{"letter":"B","text":"WPA3-Personal with a longer key"},{"letter":"C","text":"MAC filters on the access points"},{"letter":"D","text":"WPA2-Personal and a hidden SSID"}],"answer":["A"],"explanation":"With A, each person signs in with an own account, and IT disables only the account of the person who leaves. B and D still have one password for everyone, and a hidden name is easy to find. C is much work, and an attacker can copy a MAC address."},{"n":12,"domain":"d2","scenario":null,"stem":"A PC sends data to an unknown address at night. The antivirus examined all files and found nothing. A security tool shows that PowerShell runs a hidden command in memory. Which type of malware is this?","code":null,"options":[{"letter":"A","text":"An ordinary keylogger"},{"letter":"B","text":"Potentially unwanted adware"},{"letter":"C","text":"A boot sector virus"},{"letter":"D","text":"Fileless malware"}],"answer":["D"],"explanation":"D lives in memory and uses tools that belong to Windows, so a file scan finds nothing. C starts from the first sector of the disk, before Windows. A records keys. B shows ads and usually has normal files on the disk."},{"n":13,"domain":"d2","scenario":null,"stem":"The accounting team gets a mail from the director's real mailbox. It asks for an urgent payment to a new bank account. The director did not write it. What is the attack, and what is the best protection?","code":null,"options":[{"letter":"A","text":"Smishing: block all text messages on the company phones"},{"letter":"B","text":"A dictionary attack: ask for longer passwords every month"},{"letter":"C","text":"Business email compromise: call the director before you pay"},{"letter":"D","text":"An evil twin: use the guest network for each bank payment"}],"answer":["C"],"explanation":"A stolen mailbox that asks for a payment is a business email compromise. A call on a known number stops it, so C is right. A uses text messages. D is a false Wi-Fi network. B guesses passwords from a list, and it does not describe this mail."},{"n":14,"domain":"d2","scenario":null,"stem":"A technician found malware on a home PC and disconnected the PC from the network. According to the CompTIA removal steps, what comes next?","code":null,"options":[{"letter":"A","text":"Educate the user"},{"letter":"B","text":"Update the antivirus"},{"letter":"C","text":"Disable System Restore"},{"letter":"D","text":"Reinstall Windows"}],"answer":["C"],"explanation":"After the quarantine comes C, because restore points can hold a copy of the malware. B is step 5, after the start of the remediation. D is step 7, and only if the scan does not help. A is the last step."},{"n":15,"domain":"d2","scenario":null,"stem":"A hospital replaces 30 laptops with SSDs. An outside company will destroy the drives, and the hospital must prove this later. Which TWO choices are correct? (Select TWO)","code":null,"options":[{"letter":"A","text":"Degaussing the drives"},{"letter":"B","text":"Shredding the drives"},{"letter":"C","text":"A certificate of destruction"},{"letter":"D","text":"A quick format of each drive"},{"letter":"E","text":"A photo of the closed boxes"}],"answer":["B","C"],"explanation":"B destroys the chips of an SSD, and C is the proof for the hospital. A uses a magnet, and an SSD does not store data with magnetism. D leaves the data on the drive. E does not prove that anybody destroyed something."},{"n":16,"domain":"d2","scenario":null,"stem":"A family's router still has the settings from the shop. Which change gives the most protection against a stranger who opens the settings page of the router?","code":null,"options":[{"letter":"A","text":"Set the 2.4 GHz channel to number 11"},{"letter":"B","text":"Change the default admin password"},{"letter":"C","text":"Give the PCs static IP addresses"},{"letter":"D","text":"Switch off the broadcast of the SSID"}],"answer":["B"],"explanation":"Default passwords are public, so B closes the settings page for strangers. D hides the name, but simple tools still find the network. A can reduce interference and has nothing to do with security. C changes addresses and stops nobody."},{"n":17,"domain":"d2","scenario":null,"stem":"A user signs in to payroll with a password and a PIN. The security team says that this is not multifactor authentication. What should be added?","code":null,"options":[{"letter":"A","text":"A code from an authenticator app"},{"letter":"B","text":"A security question about a pet"},{"letter":"C","text":"A longer PIN with eight digits"},{"letter":"D","text":"A second password for payroll"}],"answer":["A"],"explanation":"Multifactor needs two different types of proof. A is something that the user has. A password, a PIN and an answer are all things that the user knows, so B, C and D stay with the same type."},{"n":18,"domain":"d3","scenario":null,"stem":"A PC shows \"No operating system found\". It worked yesterday, and the user copied photos in the evening. What should the technician check first?","code":null,"options":[{"letter":"A","text":"Whether the monitor cable is loose"},{"letter":"B","text":"Whether the printer driver is new"},{"letter":"C","text":"Whether the PC is in the domain"},{"letter":"D","text":"Whether a USB stick is in the PC"}],"answer":["D"],"explanation":"The PC may try to start from the stick with the photos, so D is quick and likely. A would give no message at all. C matters after Windows starts. B cannot stop a PC before Windows."},{"n":19,"domain":"d3","scenario":null,"stem":"After the installation of a new video driver, a PC shows a blue screen at each start. How can the technician remove the driver?","code":null,"options":[{"letter":"A","text":"Reset the BIOS and use Event Viewer"},{"letter":"B","text":"Start normally and use Disk Cleanup"},{"letter":"C","text":"Start in Safe Mode and use Device Manager"},{"letter":"D","text":"Start from the network and format drive C"}],"answer":["C"],"explanation":"Safe Mode loads only basic drivers, so the PC starts, and C can remove or roll back the bad one. In B, the normal start fails, and Disk Cleanup does not remove drivers. A does not change drivers. D deletes all files."},{"n":20,"domain":"d3","scenario":null,"stem":"All users can sign in to the domain, except one. Her PC shows a clock that is 20 minutes slow. She types the correct password. What should the technician do?","code":null,"options":[{"letter":"A","text":"Correct the time on her PC"},{"letter":"B","text":"Reset her domain password twice"},{"letter":"C","text":"Reinstall her network card"},{"letter":"D","text":"Delete her local user profile"}],"answer":["A"],"explanation":"A Windows domain uses Kerberos, and it accepts a difference of 5 minutes at most. A repairs the sign-in. B does not help, because the password is correct. D deletes local data without a reason. C is wrong, because other network problems are not reported."},{"n":21,"domain":"d3","scenario":null,"stem":"A phone loses half of its battery during the night, although nobody uses it. The battery is one year old. What should the technician look at first?","code":null,"options":[{"letter":"A","text":"The PIN length of the lock screen"},{"letter":"B","text":"The version of the SIM card"},{"letter":"C","text":"The brightness of the lock screen"},{"letter":"D","text":"The list of battery use for each app"}],"answer":["D"],"explanation":"D shows which app works in the background, for example one that reads the location all night. C matters only while the screen is on. A and B have no effect on the battery."},{"n":22,"domain":"d3","scenario":null,"stem":"A user installed a free flashlight app from a web page. Now the phone is slow, shows ads, and sends much data at night. Which TWO actions belong to the repair? (Select TWO)","code":null,"options":[{"letter":"A","text":"Block apps from unknown sources"},{"letter":"B","text":"Remove the flashlight app"},{"letter":"C","text":"Buy a data plan with more gigabytes"},{"letter":"D","text":"Give the app access to the location"},{"letter":"E","text":"Turn on the developer mode"}],"answer":["A","B"],"explanation":"B removes the likely cause, and A closes the way by which it came in. E opens more functions and makes the phone less safe. C pays for the data of the malware. D gives the bad app even more information."},{"n":23,"domain":"d3","scenario":null,"stem":"A page fills the full screen of a PC, plays an alarm and shows a phone number of \"Windows support\". What should the user do first?","code":null,"options":[{"letter":"A","text":"Call the phone number"},{"letter":"B","text":"Close the browser"},{"letter":"C","text":"Reinstall Windows now"},{"letter":"D","text":"Pay the small service fee"}],"answer":["B"],"explanation":"This is a web page and not a message from Windows, which never shows a phone number. B ends it. A connects the user to the criminals. D gives them money and card data. C is far too much for a web page, although a scan afterward is a good idea."},{"n":24,"domain":"d3","scenario":null,"stem":"A technician removed malware from a PC. Now no website opens in any browser, but `ping` to an internet address works. What should the technician check?","code":null,"options":[{"letter":"A","text":"The size of the recovery partition"},{"letter":"B","text":"The resolution of the monitor"},{"letter":"C","text":"The proxy settings of the PC"},{"letter":"D","text":"The battery of the motherboard"}],"answer":["C"],"explanation":"Malware often sends the browser through its own proxy. When the malware is gone, the setting stays and points to nothing, so C is right. A connection that answers `ping` is good. A, B and D have no effect on websites."},{"n":25,"domain":"d4","scenario":null,"stem":"A full backup runs on Sunday night. An incremental backup runs every other night. The drive fails on Wednesday at noon. Which backups does the technician need for a full restore?","code":null,"options":[{"letter":"A","text":"Sunday, Monday and Tuesday"},{"letter":"B","text":"Only Sunday and Tuesday"},{"letter":"C","text":"Only Monday and Tuesday"},{"letter":"D","text":"Only the one from Tuesday"}],"answer":["A"],"explanation":"Each incremental backup has only the changes since the one before, so the technician needs the full backup and all later ones, which is A. B is correct for differential backups. C and D have no full backup, so most files would be missing."},{"n":26,"domain":"d4","scenario":null,"stem":"A technician must install a security update on a server during the night. The maintenance window is from 1:00 to 5:00, and the rollback takes 90 minutes. At what time, at the latest, must the technician decide to go back?","code":null,"options":[{"letter":"A","text":"1:30"},{"letter":"B","text":"4:30"},{"letter":"C","text":"5:00"},{"letter":"D","text":"3:30"}],"answer":["D"],"explanation":"The rollback must also end inside the window. 5:00 minus 90 minutes is D. At C, the window is over. A is too early and leaves almost no time for the update. From B, the rollback would end at 6:00."},{"n":27,"domain":"d4","scenario":null,"stem":"A technician finds illegal files on a company PC. The PC is on, and the user is not there. The policy names a responsible manager. Which TWO actions are correct? (Select TWO)","code":null,"options":[{"letter":"A","text":"Inform the manager from the policy"},{"letter":"B","text":"Write down who has the PC and when"},{"letter":"C","text":"Delete the files so nobody can see them"},{"letter":"D","text":"Restart the PC to stop open programs"},{"letter":"E","text":"Ask the user about the files by chat"}],"answer":["A","B"],"explanation":"A follows the policy, and B starts the chain of custody. C destroys evidence. D empties the memory, which can hold evidence too. E warns the person, who could then delete more."},{"n":28,"domain":"d4","scenario":null,"stem":"A customer shouts on the phone because her printer stopped for the third time this month. What is the best first reaction?","code":null,"options":[{"letter":"A","text":"Tell her that she uses the printer in a wrong way"},{"letter":"B","text":"Listen, stay calm, and repeat the problem back to her"},{"letter":"C","text":"Transfer her to a colleague before she can finish"},{"letter":"D","text":"Explain that other customers have worse problems"}],"answer":["B"],"explanation":"B shows that you take the problem seriously, and it checks that you understood it. D makes the problem small. A blames the customer. C means that she must tell the story a fourth time."},{"n":29,"domain":"d4","scenario":null,"stem":"A colleague sends a script and says that it \"cleans old folders\". The script contains the line below. Backups of the folder `/data` are important. What happens when it runs?","code":{"lang":"bash","text":"rm -rf /data /old"},"options":[{"letter":"A","text":"It asks you before it deletes each file"},{"letter":"B","text":"It deletes `/data` and `/old`"},{"letter":"C","text":"It moves the two folders to the trash"},{"letter":"D","text":"It deletes only `/data/old`"}],"answer":["B"],"explanation":"The space makes two separate folders, so B is right, and the important folder is lost. D would need `/data/old` without a space. A is wrong, because `-f` never asks. C does not exist here: `rm` has no trash folder."},{"n":30,"domain":"d4","scenario":null,"stem":"An employee wants to use a public AI chatbot to write a summary of a customer contract. The company has no private AI tool. What should a technician advise?","code":null,"options":[{"letter":"A","text":"Enter it, but change the language of the text first"},{"letter":"B","text":"Enter it, and delete the chat history afterward"},{"letter":"C","text":"Enter only the pages that contain the customer's data"},{"letter":"D","text":"Do not enter it, and check the company's AI policy"}],"answer":["D"],"explanation":"A public tool can keep what you type, and the contract is confidential, so D is right. With B, the provider can still have a copy. In A, another language hides nothing. C sends exactly the data that needs protection."}]}]</script>
+<script>
+(function () {
+  "use strict";
+  var REPO = "https://github.com/preporato/comptia-a-plus-study-guide";
+  var BANKS = JSON.parse(document.getElementById("banks").textContent);
+  var BY_ID = {};
+  BANKS.forEach(function (b) { BY_ID[b.id] = b; });
+  var app = document.getElementById("app");
+  var topLink = document.getElementById("top-link");
+  var S = null;        // the running session
+  var timerId = null;
+
+  // ---------- helpers ----------
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+  function rich(s) { return esc(s).replace(/`([^`]+)`/g, "<code>$1</code>"); }
+  function same(a, b) { return a.length === b.length && a.slice().sort().join() === b.slice().sort().join(); }
+  function words(n) { return ["zero", "one", "two", "three", "four", "five"][n] || String(n); }
+  function joinLetters(l) { return l.length === 2 ? l.join(" and ") : l.join(", "); }
+  function shortCode(b) { return b.code.split(" (")[0]; }
+  function roleLine(b) {
+    return "Exam " + b.code.replace(/^.*\(|\)$/g, "");
+  }
+  function clock(ms) {
+    var s = Math.max(0, Math.round(ms / 1000));
+    var m = Math.floor(s / 60);
+    return (m < 10 ? "0" : "") + m + ":" + (s % 60 < 10 ? "0" : "") + (s % 60);
+  }
+  function getBest(id) {
+    try { return JSON.parse(localStorage.getItem("aplus:v1:best:" + id) || "null"); } catch (e) { return null; }
+  }
+  function saveBest(id, correct, total) {
+    try {
+      var best = getBest(id);
+      if (!best || correct > best.correct) {
+        localStorage.setItem("aplus:v1:best:" + id, JSON.stringify({ correct: correct, total: total, at: Date.now() }));
+      }
+    } catch (e) { /* storage unavailable */ }
+  }
+  function setTop(b) {
+    if (b) {
+      topLink.href = b.certPage;
+      topLink.innerHTML = esc(shortCode(b)) + '<span class="long"> on Preporato</span> ↗';
+    } else {
+      topLink.href = REPO;
+      topLink.textContent = "GitHub ↗";
+    }
+  }
+  function stopTimer() { if (timerId) { clearInterval(timerId); timerId = null; } }
+  function top() { window.scrollTo(0, 0); }
+
+  // ---------- home ----------
+  function viewHome() {
+    stopTimer();
+    S = null;
+    setTop(null);
+    document.title = "CompTIA A+ practice test: Core 1 (220-1201) and Core 2 (220-1202)";
+    app.innerHTML =
+      '<h1>Practice for CompTIA A+</h1>' +
+      '<p class="lead">30 questions for each of the two A+ exams, with an explanation for each answer. ' +
+      'Practice without a timer, or take a timed test and get a score for each domain.</p>' +
+      '<div class="grid">' + BANKS.map(card).join("") + '</div>' +
+      '<p class="note">Your result links each weak domain to its part of the <a href="' + REPO + '">study guide</a>. Your best score stays in this browser.</p>';
+  }
+  function card(b) {
+    var best = getBest(b.id);
+    return '<article class="card">' +
+      '<div class="cover" aria-hidden="true"><b>' + esc(shortCode(b)) + '</b><span>' + esc(roleLine(b)) + '</span></div>' +
+      '<div class="card-body">' +
+        '<h2>' + esc(b.name) + '</h2>' +
+        '<p class="meta">' + b.questions.length + ' questions · ' + b.domains.length + ' domains · timed test ' + b.minutes + ' minutes</p>' +
+        (best ? '<p class="best">Your best: ' + best.correct + ' of ' + best.total + '</p>' : '') +
+        '<div class="row">' +
+          '<button class="btn btn-dark btn-grow" data-start="' + b.id + '" data-mode="timed">Timed test</button>' +
+          '<button class="btn btn-ghost btn-grow" data-start="' + b.id + '" data-mode="practice">Practice</button>' +
+        '</div>' +
+      '</div></article>';
+  }
+
+  // ---------- exam intro (deep links such as #core-1) ----------
+  function viewIntro(b) {
+    stopTimer();
+    S = null;
+    setTop(b);
+    document.title = b.code + " practice test · CompTIA A+ study guide";
+    var best = getBest(b.id);
+    var multi = b.questions.filter(function (q) { return q.answer.length > 1; }).length;
+    app.innerHTML = '<div class="narrow">' +
+      '<div class="card" style="margin-top:16px"><div class="cover" aria-hidden="true"><b>' + esc(shortCode(b)) + '</b><span>' + esc(roleLine(b)) + '</span></div></div>' +
+      '<h1>' + esc(b.code) + ' practice test</h1>' +
+      '<p class="lead">' + b.questions.length + ' questions for ' + esc(b.name) + '. They cover the exam’s ' + b.domains.length + ' domains by their official weights. ' +
+      multi + ' of them ask for two answers, and both must be right.</p>' +
+      (best ? '<p class="best">Your best so far: ' + best.correct + ' of ' + best.total + '</p>' : '') +
+      '<div class="row">' +
+        '<button class="btn btn-dark btn-grow" data-start="' + b.id + '" data-mode="timed">Timed test (' + b.minutes + ' minutes)</button>' +
+        '<button class="btn btn-ghost btn-grow" data-start="' + b.id + '" data-mode="practice">Practice with explanations</button>' +
+      '</div>' +
+      '<p class="note">The real exam has ' + b.exam.questions + ' questions at most, in ' + b.exam.minutes + ' minutes. The timed test has the same pace: one minute for each question. ' +
+      '<a href="./">Back to both exams</a></p>' +
+    '</div>';
+  }
+
+  // ---------- quiz ----------
+  function start(id, mode, subset) {
+    var b = BY_ID[id];
+    if (!b) return viewHome();
+    stopTimer();
+    var idx = subset || b.questions.map(function (_, i) { return i; });
+    S = {
+      b: b, mode: mode, idx: idx, i: 0, ans: {}, checked: {}, flag: {}, retry: !!subset,
+      started: Date.now(), done: false,
+      deadline: mode === "timed" ? Date.now() + Math.round(b.minutes * 60000 * idx.length / b.questions.length) : null
+    };
+    setTop(b);
+    document.title = b.code + " " + (mode === "timed" ? "timed test" : "practice") + " · CompTIA A+ study guide";
+    if (S.deadline) {
+      timerId = setInterval(function () {
+        var left = S.deadline - Date.now();
+        var el = document.getElementById("timer");
+        if (el) {
+          el.textContent = clock(left);
+          el.classList.toggle("low", left < 5 * 60000);
+        }
+        if (left <= 0) finish();
+      }, 1000);
+    }
+    viewQuiz();
+    top();
+  }
+
+  function current() { return S.b.questions[S.idx[S.i]]; }
+
+  function viewQuiz() {
+    var b = S.b, qi = S.idx[S.i], q = b.questions[qi], n = S.idx.length;
+    var multi = q.answer.length > 1;
+    var chosen = S.ans[qi] || [];
+    var checked = S.mode === "practice" && S.checked[qi];
+    var scenario = null;
+    if (q.scenario) b.scenarios.forEach(function (s) { if (s.id === q.scenario) scenario = s; });
+    var domain = null;
+    b.domains.forEach(function (d) { if (d.id === q.domain) domain = d; });
+    var answeredCount = Object.keys(S.ans).filter(function (k) { return S.ans[k].length; }).length;
+
+    var html = '<div class="narrow">' +
+      '<div class="qhead"><span>' + esc(b.code) + ' <span class="mode">· ' + (S.mode === "timed" ? "Timed test" : (S.retry ? "Retry" : "Practice")) + '</span></span>' +
+      (S.deadline ? '<span class="timer" id="timer" role="timer" aria-label="Time left">' + clock(S.deadline - Date.now()) + '</span>'
+                  : '<span>' + (S.i + 1) + ' / ' + n + '</span>') +
+      '</div>' +
+      '<div class="bar" aria-hidden="true"><i style="width:' + Math.round(100 * (S.mode === "timed" ? answeredCount : S.i + (checked ? 1 : 0)) / n) + '%"></i></div>';
+
+    if (scenario) {
+      html += '<details class="scenario" open><summary>Scenario: ' + esc(scenario.title) + '</summary><p>' + rich(scenario.text) + '</p></details>';
+    }
+    html += '<p class="qlabel"><b>Question ' + (S.i + 1) + ' of ' + n + '</b> · ' + esc(domain ? domain.name : "") + '</p>' +
+      '<p class="stem" id="stem">' + rich(q.stem) + '</p>';
+    if (q.code) html += '<pre><code>' + esc(q.code.text) + '</code></pre>';
+    if (multi && !checked) html += '<p class="hint" id="hint">Choose ' + words(q.answer.length) + '.</p>';
+
+    html += '<fieldset class="opts' + (multi ? ' multi' : '') + '" aria-labelledby="stem"><legend class="sr-only">Answer options</legend>';
+    q.options.forEach(function (o) {
+      var isChosen = chosen.indexOf(o.letter) >= 0;
+      var cls = "opt";
+      if (checked) {
+        cls += " locked";
+        if (q.answer.indexOf(o.letter) >= 0) cls += " right";
+        else if (isChosen) cls += " wrong";
+      } else if (isChosen) cls += " sel";
+      html += '<label class="' + cls + '"><input type="' + (multi ? "checkbox" : "radio") + '" name="opt" value="' + o.letter + '"' +
+        (isChosen ? " checked" : "") + (checked ? " disabled" : "") + '><span class="let" aria-hidden="true">' + o.letter + '</span>' +
+        '<span class="txt"><span class="sr-only">' + o.letter + '. </span>' + rich(o.text) + '</span></label>';
+    });
+    html += '</fieldset>';
+
+    if (checked) {
+      var ok = same(chosen, q.answer);
+      html += '<div class="feedback" role="status"><h3 class="' + (ok ? "ok" : "bad") + '">' +
+        (ok ? "Correct" : "Not quite. The answer is " + joinLetters(q.answer) + ".") + '</h3>' +
+        '<p>' + rich(q.explanation) + '</p></div>';
+    }
+
+    html += '<div class="actions">';
+    if (S.mode === "practice") {
+      if (!checked) {
+        html += '<button class="btn btn-dark btn-grow" data-act="check"' + (chosen.length === q.answer.length ? "" : " disabled") + '>Check answer</button>';
+      } else {
+        html += '<button class="btn btn-dark btn-grow" data-act="next">' + (S.i + 1 < n ? "Next question" : "See results") + '</button>';
+      }
+      html += '<button class="btn btn-ghost" data-act="quit">End practice</button>';
+    } else {
+      html += '<button class="btn btn-ghost" data-act="prev"' + (S.i === 0 ? " disabled" : "") + '>Back</button>' +
+        '<button class="btn btn-ghost" data-act="flag" aria-pressed="' + (S.flag[qi] ? "true" : "false") + '">' + (S.flag[qi] ? "Unflag" : "Flag for review") + '</button>' +
+        (S.i + 1 < n ? '<button class="btn btn-dark btn-grow" data-act="next">Next</button>'
+                     : '<button class="btn btn-dark btn-grow" data-act="finish">Finish test</button>');
+    }
+    html += '</div>';
+
+    if (S.mode === "timed") {
+      html += '<nav class="nav" aria-label="Questions"><p>' + answeredCount + ' of ' + n + ' answered' +
+        (Object.keys(S.flag).filter(function (k) { return S.flag[k]; }).length ? ' · flagged questions have a dot' : '') + '</p><div class="dots">';
+      S.idx.forEach(function (qIndex, pos) {
+        var cls = "dot";
+        if ((S.ans[qIndex] || []).length) cls += " done";
+        if (pos === S.i) cls += " cur";
+        if (S.flag[qIndex]) cls += " flagged";
+        html += '<button class="' + cls + '" data-go="' + pos + '" aria-label="Question ' + (pos + 1) + '"' + (pos === S.i ? ' aria-current="step"' : '') + '>' + (pos + 1) + '</button>';
+      });
+      html += '</div>' + (S.i + 1 < n ? '<div class="actions"><button class="btn btn-ghost btn-grow" data-act="finish">Finish test</button></div>' : '') + '</nav>';
+    }
+    html += '</div>';
+    app.innerHTML = html;
+  }
+
+  function choose(letter) {
+    var qi = S.idx[S.i], q = current();
+    if (S.mode === "practice" && S.checked[qi]) return;
+    var chosen = (S.ans[qi] || []).slice();
+    var multi = q.answer.length > 1;
+    if (!multi) chosen = [letter];
+    else {
+      var at = chosen.indexOf(letter);
+      if (at >= 0) chosen.splice(at, 1);
+      else {
+        chosen.push(letter);
+        if (chosen.length > q.answer.length) chosen.shift(); // keep the most recent picks
+      }
+    }
+    S.ans[qi] = chosen;
+    var focusLetter = letter;
+    viewQuiz();
+    var input = app.querySelector('input[value="' + focusLetter + '"]');
+    if (input) input.focus({ preventScroll: true });
+  }
+
+  function act(name) {
+    var n = S.idx.length, qi = S.idx[S.i], q = current();
+    if (name === "check") {
+      if ((S.ans[qi] || []).length !== q.answer.length) return;
+      S.checked[qi] = true;
+      viewQuiz();
+      var fb = app.querySelector(".feedback");
+      if (fb) fb.scrollIntoView({ block: "nearest", behavior: "smooth" });
+    } else if (name === "next") {
+      if (S.i + 1 < n) { S.i++; viewQuiz(); top(); } else finish();
+    } else if (name === "prev") {
+      if (S.i > 0) { S.i--; viewQuiz(); top(); }
+    } else if (name === "flag") {
+      S.flag[qi] = !S.flag[qi]; viewQuiz();
+    } else if (name === "finish") {
+      var unanswered = S.idx.filter(function (k) { return !(S.ans[k] || []).length; }).length;
+      if (unanswered && !window.confirm(unanswered + " question" + (unanswered === 1 ? " is" : "s are") + " unanswered. Finish anyway?")) return;
+      finish();
+    } else if (name === "quit") {
+      finish();
+    }
+  }
+
+  // ---------- results ----------
+  function finish() {
+    if (!S || S.done) return;
+    stopTimer();
+    S.done = true;
+    S.ended = Date.now();
+    viewResults(true);
+    top();
+  }
+
+  function viewResults(showMissedOnly) {
+    var b = S.b;
+    var practiceSeen = S.mode === "practice" ? S.idx.filter(function (k) { return S.checked[k]; }) : S.idx;
+    var pool = S.mode === "practice" ? practiceSeen : S.idx;
+    var total = pool.length;
+    var correct = 0, missed = [];
+    var per = {};
+    b.domains.forEach(function (d) { per[d.id] = { right: 0, total: 0 }; });
+    pool.forEach(function (k) {
+      var q = b.questions[k];
+      var ok = same(S.ans[k] || [], q.answer);
+      per[q.domain].total++;
+      if (ok) { correct++; per[q.domain].right++; } else missed.push(k);
+    });
+    if (!S.retry && total === b.questions.length) saveBest(b.id, correct, total);
+    var pct = total ? Math.round(100 * correct / total) : 0;
+    var minutes = Math.max(1, Math.round((S.ended - S.started) / 60000));
+
+    var html = '<div class="narrow">' +
+      '<p class="qhead"><span>' + esc(b.code) + ' <span class="mode">· ' + (S.mode === "timed" ? "Timed test" : (S.retry ? "Retry" : "Practice")) + ' results</span></span></p>';
+    if (!total) {
+      html += '<h1>No answers yet</h1><p class="lead">Answer at least one question to see a score.</p>' +
+        '<div class="actions"><button class="btn btn-dark" data-start="' + b.id + '" data-mode="' + S.mode + '">Start again</button>' +
+        '<a class="btn btn-ghost" href="./">Both exams</a></div></div>';
+      app.innerHTML = html;
+      return;
+    }
+    html += '<p class="score">' + correct + ' / ' + total + '<small>' + pct + '%</small></p>' +
+      '<p class="sub">' + (S.mode === "timed" ? "Finished in " + minutes + " minute" + (minutes === 1 ? "" : "s") + "." : "Practice run, " + total + " question" + (total === 1 ? "" : "s") + " checked.") + '</p>' +
+      '<p class="fine">The real exam has a scale from 100 to 900, and you pass at ' + S.b.exam.pass + '. That is not a percentage, so use this result only to find your weak domains.</p>';
+
+    html += '<section class="panel"><h2>By domain</h2>';
+    b.domains.forEach(function (d) {
+      var t = per[d.id];
+      if (!t.total) return;
+      var r = t.right / t.total;
+      html += '<div class="drow"><span class="dname">' + esc(d.name) + '</span><span class="dnum">' + t.right + ' of ' + t.total + '</span>' +
+        '<div class="bar" aria-hidden="true"><i class="' + (r >= 0.7 ? "good" : "weak") + '" style="width:' + Math.max(4, Math.round(100 * r)) + '%"></i></div>' +
+        '<span class="dmeta">' + d.weight + '% of the exam' + (r < 0.7 ? ' · <a href="' + esc(d.guide) + '">Review this domain in the guide</a>' : '') + '</span></div>';
+    });
+    html += '</section>';
+
+    html += '<section class="cta"><h2>Do you want more practice?</h2>' +
+      '<p>The ' + esc(b.code) + ' page on Preporato has more free sample questions, interactive lessons, and timed practice tests with performance-based questions (paid).</p>' +
+      '<a class="btn" href="' + esc(b.certPage) + '">Open the ' + esc(shortCode(b)) + ' page ↗</a></section>';
+
+    html += '<div class="actions">' +
+      (missed.length ? '<button class="btn btn-dark btn-grow" data-act="retry">Retry the ' + missed.length + ' you missed</button>' : '') +
+      '<button class="btn btn-ghost btn-grow" data-start="' + b.id + '" data-mode="' + (S.mode === "timed" ? "timed" : "practice") + '">Start over</button>' +
+      '<a class="btn btn-ghost btn-grow" href="./">Both exams</a></div>';
+
+    var only = showMissedOnly && missed.length > 0;
+    html += '<section class="review"><div class="review-head"><h2>Review</h2>' +
+      (missed.length ? '<label class="toggle"><input type="checkbox" id="only-missed"' + (only ? " checked" : "") + '> Only the ones I missed</label>' : '') +
+      '</div>';
+    pool.forEach(function (k) {
+      var q = b.questions[k];
+      var yours = S.ans[k] || [];
+      var ok = same(yours, q.answer);
+      if (only && ok) return;
+      var pos = S.idx.indexOf(k) + 1;
+      html += '<details class="item"><summary><span class="mark ' + (ok ? "ok" : "bad") + '" aria-label="' + (ok ? "Correct" : "Incorrect") + '">' + (ok ? "✓" : "✗") + '</span>' +
+        '<span class="q">' + pos + '. ' + rich(q.stem) + '</span></summary><div class="body">' +
+        '<p class="yours">Your answer: ' + (yours.length ? joinLetters(yours.slice().sort()) : "none") + ' · Correct: ' + joinLetters(q.answer) + '</p>' +
+        '<div class="opts">';
+      q.options.forEach(function (o) {
+        var cls = "opt locked";
+        if (q.answer.indexOf(o.letter) >= 0) cls += " right";
+        else if (yours.indexOf(o.letter) >= 0) cls += " wrong";
+        html += '<div class="' + cls + '"><span class="let" aria-hidden="true">' + o.letter + '</span><span class="txt"><span class="sr-only">' + o.letter + '. </span>' + rich(o.text) + '</span></div>';
+      });
+      html += '</div><p class="exp">' + rich(q.explanation) + '</p></div></details>';
+    });
+    html += '</section></div>';
+    app.innerHTML = html;
+    S.missed = missed;
+  }
+
+  // ---------- events ----------
+  app.addEventListener("change", function (e) {
+    var t = e.target;
+    if (t.name === "opt" && S && !S.done) choose(t.value);
+    if (t.id === "only-missed" && S) viewResults(t.checked);
+  });
+  app.addEventListener("click", function (e) {
+    var el = e.target.closest("[data-start],[data-act],[data-go]");
+    if (!el) return;
+    if (el.hasAttribute("data-start")) {
+      start(el.getAttribute("data-start"), el.getAttribute("data-mode"));
+    } else if (el.hasAttribute("data-go")) {
+      S.i = Number(el.getAttribute("data-go")); viewQuiz(); top();
+    } else {
+      var a = el.getAttribute("data-act");
+      if (a === "retry") start(S.b.id, "practice", S.missed.slice());
+      else act(a);
+    }
+  });
+  document.addEventListener("keydown", function (e) {
+    if (!S || S.done || e.metaKey || e.ctrlKey || e.altKey) return;
+    var tag = (e.target.tagName || "").toLowerCase();
+    if (tag === "textarea") return;
+    var k = e.key.toLowerCase();
+    var q = current();
+    var map = { a: 0, b: 1, c: 2, d: 3, e: 4, "1": 0, "2": 1, "3": 2, "4": 3, "5": 4 };
+    if (k in map && q.options[map[k]]) { e.preventDefault(); choose(q.options[map[k]].letter); return; }
+    if (k === "enter" && tag !== "button" && tag !== "a") {
+      e.preventDefault();
+      var qi = S.idx[S.i];
+      if (S.mode === "practice") act(S.checked[qi] ? "next" : "check");
+      else act(S.i + 1 < S.idx.length ? "next" : "finish");
+    }
+  });
+  window.addEventListener("beforeunload", function (e) {
+    if (S && !S.done && Object.keys(S.ans).length) { e.preventDefault(); e.returnValue = ""; }
+  });
+  function route() {
+    var id = (location.hash || "").replace(/^#\/?/, "").split("/")[0];
+    if (S && !S.done && Object.keys(S.ans).length && !window.confirm("Leave this test? Your answers will be lost.")) return;
+    if (id && BY_ID[id]) viewIntro(BY_ID[id]); else viewHome();
+    top();
+  }
+  window.addEventListener("hashchange", route);
+  route();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,474 @@
+{
+  "id": "core-1",
+  "code": "Core 1 (220-1201)",
+  "name": "CompTIA A+ Core 1 (220-1201)",
+  "cert_page": "https://preporato.com/certificates/a-plus-core-1",
+  "exam": {
+    "questions": 90,
+    "minutes": 90,
+    "pass": 675
+  },
+  "minutes": 30,
+  "domains": [
+    {
+      "id": "d1",
+      "name": "Mobile Devices",
+      "weight": 13
+    },
+    {
+      "id": "d2",
+      "name": "Networking",
+      "weight": 23
+    },
+    {
+      "id": "d3",
+      "name": "Hardware",
+      "weight": 25
+    },
+    {
+      "id": "d4",
+      "name": "Virtualization and Cloud Computing",
+      "weight": 11
+    },
+    {
+      "id": "d5",
+      "name": "Hardware and Network Troubleshooting",
+      "weight": 28
+    }
+  ],
+  "scenarios": [],
+  "questions": [
+    {
+      "domain": "d1",
+      "stem": "A technician replaced the cracked lid of a laptop. The laptop now finds the Wi-Fi only when it stands next to the access point. The same wireless card worked well before the repair. What should the technician check first?",
+      "options": {
+        "a": "The antenna wires on the wireless card",
+        "b": "The driver version of the wireless card",
+        "c": "The channel width of the access point",
+        "d": "The airplane mode switch of the laptop"
+      },
+      "answer": [
+        "a"
+      ],
+      "explanation": "The antennas are in the lid, and their wires go to the card. They are easy to leave loose after a lid repair, so {a} is right. {b} did not change during the repair. {c} would hurt all devices in the room. With {d} on, the laptop would find no network at all."
+    },
+    {
+      "domain": "d1",
+      "stem": "A sales employee has one USB-C laptop. At the desk, one cable must charge the laptop and connect two monitors, a wired network and a keyboard. Which accessory fits best?",
+      "options": {
+        "a": "A powered docking station",
+        "b": "A four-port USB 2.0 hub",
+        "c": "An unpowered card reader",
+        "d": "A Bluetooth multipoint adapter"
+      },
+      "answer": [
+        "a"
+      ],
+      "explanation": "{a} has its own power supply, so it can charge the laptop and run monitors and a network port over one cable. {b} has no video outputs and no network port. {c} only reads memory cards. {d} connects wireless devices, but it cannot charge a laptop or run monitors."
+    },
+    {
+      "domain": "d1",
+      "stem": "An employee wants to read company mail on a private phone. The company must be able to remove its data when the employee leaves, and it must not touch the private photos. Which solution is best?",
+      "options": {
+        "a": "A managed work profile through MDM",
+        "b": "A forwarding rule to private mail",
+        "c": "A full remote wipe on the last day",
+        "d": "A shared mailbox with one password"
+      },
+      "answer": [
+        "a"
+      ],
+      "explanation": "{a} keeps work apps and data in a separate area, and the company can delete only that area. {b} moves company mail to a place that the company cannot control. {c} also erases the photos. {d} gives no control over the phone, and nobody can see who used the password."
+    },
+    {
+      "domain": "d1",
+      "stem": "A user tries to connect a new Bluetooth headset to a tablet. The headset is charged and switched on. Bluetooth is on in the tablet, but the headset is not in the list. What should the user do next?",
+      "options": {
+        "a": "Put the headset in pairing mode",
+        "b": "Reset the tablet's network settings",
+        "c": "Enter 0000 in the Wi-Fi password field",
+        "d": "Turn off the tablet's location services"
+      },
+      "answer": [
+        "a"
+      ],
+      "explanation": "A Bluetooth accessory is visible to new devices only in pairing mode, so {a} is the next step. {b} deletes saved networks and is too much for this problem. {c} mixes two things: a PIN such as 0000 is for the pairing itself, after the headset is in the list. {d} has no effect on a headset."
+    },
+    {
+      "domain": "d2",
+      "stem": "A new firewall is in place. Users can open web pages and send mail, but the mail app on their PCs shows no new messages. All phones and PCs of a user must show the same mailbox. Which port must the technician open?",
+      "options": {
+        "a": "143",
+        "b": "110",
+        "c": "25",
+        "d": "389"
+      },
+      "answer": [
+        "a"
+      ],
+      "explanation": "IMAP uses port {a}. It receives mail and leaves it on the server, so all devices show the same mailbox. {b} is POP3, which usually moves the mail to one device. {c} is SMTP, and sending already works. {d} is LDAP, the company directory."
+    },
+    {
+      "domain": "d2",
+      "stem": "A clinic installs three access points on one floor, all with 2.4 GHz radios. Each access point can hear the other two. Which channel plan causes the least interference?",
+      "options": {
+        "a": "1, 6 and 11 at 20 MHz",
+        "b": "1, 4 and 8 at 20 MHz",
+        "c": "6, 6 and 6 at 40 MHz",
+        "d": "1, 3 and 5 at 40 MHz"
+      },
+      "answer": [
+        "a"
+      ],
+      "explanation": "At 2.4 GHz only channels 1, 6 and 11 do not overlap, and only with a width of 20 MHz, so {a} is right. In {b}, neighbors such as 1 and 4 overlap. In {c}, all three share the same channel, and 40 MHz covers most of the band. {d} overlaps almost completely."
+    },
+    {
+      "domain": "d2",
+      "stem": "A printer gets a different IP address after each long weekend, and then users cannot print. The administrator wants the printer to stay on DHCP and always get the same address. What should the administrator configure?",
+      "options": {
+        "a": "A reservation for the printer's MAC address",
+        "b": "An exclusion for the printer's IP address",
+        "c": "A shorter lease time for the full scope",
+        "d": "A static address in the printer's menu"
+      },
+      "answer": [
+        "a"
+      ],
+      "explanation": "With {a}, the DHCP server gives this printer the same address each time. {b} tells the server never to give that address, so the printer would get another one. {c} makes the problem more frequent. {d} works too, but then the printer is no longer on DHCP."
+    },
+    {
+      "domain": "d2",
+      "stem": "A company moved its mail to a cloud provider. Other companies now mark its messages as spam. Which DNS record type holds the list of servers that may send mail for the domain?",
+      "options": {
+        "a": "TXT",
+        "b": "CNAME",
+        "c": "AAAA",
+        "d": "MX"
+      },
+      "answer": [
+        "a"
+      ],
+      "explanation": "SPF is the list of allowed senders, and it is stored in a {a} record. {b} is an alias for another name. {c} holds an IPv6 address. {d} names the server that receives mail for the domain, and it says nothing about who may send."
+    },
+    {
+      "domain": "d2",
+      "stem": "A new ceiling access point needs 25 W. The switch in the cabinet has no Power over Ethernet, and there is no power socket on the ceiling. Which solution costs the least work?",
+      "options": {
+        "a": "An 802.3at injector in the cabinet",
+        "b": "An 802.3af injector in the cabinet",
+        "c": "A longer patch cable to the ceiling",
+        "d": "A media converter at the access point"
+      },
+      "answer": [
+        "a"
+      ],
+      "explanation": "{a} adds up to 30 W to the network cable, enough for 25 W, and the old switch stays. {b} gives only 15.4 W. {c} carries no power if nothing puts power into it. {d} changes between copper and fiber and needs power itself."
+    },
+    {
+      "domain": "d2",
+      "stem": "A PC cannot open any website. The technician runs a command and sees the output below. What does the address tell the technician?",
+      "options": {
+        "a": "The PC got no answer from a DHCP server",
+        "b": "The PC uses a wrong DNS server address",
+        "c": "The router blocks the PC with a firewall",
+        "d": "The PC has a public address by mistake"
+      },
+      "answer": [
+        "a"
+      ],
+      "explanation": "Windows gives itself an address that starts with 169.254 when no DHCP server answers, so {a} is right. With {b}, the PC would have a normal address and only names would fail. With {c}, the address would be normal too. {d} is wrong, because 169.254 addresses are never used on the internet.",
+      "code": {
+        "lang": "text",
+        "text": "Ethernet adapter Ethernet:\n   IPv4 Address. . . . . : 169.254.83.107\n   Subnet Mask . . . . . : 255.255.0.0\n   Default Gateway . . . :"
+      }
+    },
+    {
+      "domain": "d2",
+      "stem": "A technician must find both ends of one unlabeled cable among 60 cables in a ceiling, then attach a new RJ45 plug to it. Which TWO tools does the technician need? (Select TWO)",
+      "options": {
+        "a": "Toner probe",
+        "b": "Crimper",
+        "c": "Punchdown tool",
+        "d": "Loopback plug",
+        "e": "Wi-Fi analyzer"
+      },
+      "answer": [
+        "a",
+        "b"
+      ],
+      "explanation": "{a} sends a tone into one end and finds it at the other end. {b} presses the plug onto the cable. {c} is for patch panels and wall sockets, which have no plug. {d} tests a network port. {e} shows wireless networks and cannot find a cable."
+    },
+    {
+      "domain": "d3",
+      "stem": "A designer needs a monitor on which colors look correct, also for a customer who looks from the side. Speed is not important. Which panel type should a technician recommend first?",
+      "options": {
+        "a": "IPS",
+        "b": "TN",
+        "c": "VA",
+        "d": "CCFL"
+      },
+      "answer": [
+        "a"
+      ],
+      "explanation": "{a} panels have correct colors and keep them when you look from the side. {b} panels are fast and cheap, but colors change with the angle. {c} panels have the best contrast of the LCD types and change a little from the side. {d} is a type of lamp behind old LCD panels."
+    },
+    {
+      "domain": "d3",
+      "stem": "A user bought a cable with a USB-C plug on both ends. It charges the laptop, but the external monitor stays black. The same port and monitor work with a cable from a colleague. What is the most likely cause?",
+      "options": {
+        "a": "The new cable has no wires for video",
+        "b": "The laptop needs a higher resolution",
+        "c": "The monitor needs a new power supply",
+        "d": "The USB-C port of the laptop is broken"
+      },
+      "answer": [
+        "a"
+      ],
+      "explanation": "USB-C is only the shape of the plug. Some cables carry only power and slow data, so {a} fits. {b} cannot make a monitor black when another cable works. {c} and {d} are not possible, because the same monitor and port work with the other cable."
+    },
+    {
+      "domain": "d3",
+      "stem": "A technician installs two equal memory modules in a board with four slots. The slots have the names A1, A2, B1 and B2, and the PC must use dual channel. The manual recommends the second slot of each channel. Which slots are correct?",
+      "options": {
+        "a": "A2 and B2",
+        "b": "A1 and A2",
+        "c": "B1 and B2",
+        "d": "A1 and B2"
+      },
+      "answer": [
+        "a"
+      ],
+      "explanation": "The letters are the channels, and the second slot of each channel is number 2, so {a} is right. {b} and {c} put both modules in one channel. {d} uses two channels, but A1 is the first slot, which this manual does not recommend."
+    },
+    {
+      "domain": "d3",
+      "stem": "A file server has four drives of 4 TB. The owner wants to lose no data when any two drives fail at the same time. Which RAID level fits, and how much space can the owner use?",
+      "options": {
+        "a": "RAID 6 with 8 TB",
+        "b": "RAID 5 with 12 TB",
+        "c": "RAID 10 with 8 TB",
+        "d": "RAID 0 with 16 TB"
+      },
+      "answer": [
+        "a"
+      ],
+      "explanation": "{a} survives any two failed drives, and two of the four drives are used for parity. {b} survives only one. {c} survives two failures only if they are in different mirrors, so \"any two\" is not safe. {d} loses all data with the first failure."
+    },
+    {
+      "domain": "d3",
+      "stem": "A laptop has one M.2 slot. The manual says that the slot supports \"PCIe only\". A user puts in an M.2 SATA SSD, and the drive does not appear in the UEFI. What should the technician do?",
+      "options": {
+        "a": "Install an M.2 NVMe SSD",
+        "b": "Change the file system to exFAT",
+        "c": "Connect a SATA power cable",
+        "d": "Enable Secure Boot in the UEFI"
+      },
+      "answer": [
+        "a"
+      ],
+      "explanation": "M.2 is only the shape. This slot speaks PCIe, so it needs an NVMe drive, which is {a}. {b} is not possible on a drive that the PC cannot see. {c} does not exist for M.2 drives, because they get power from the slot. {d} checks startup software and does not change the slot."
+    },
+    {
+      "domain": "d3",
+      "stem": "A gamer adds a video card with one 8-pin power plug. The PC starts, but it switches off each time a game loads. Without the card, the PC is stable. What should the technician check first?",
+      "options": {
+        "a": "The wattage of the power supply",
+        "b": "The speed of the case fans",
+        "c": "The refresh rate of the monitor",
+        "d": "The size of the paging file"
+      },
+      "answer": [
+        "a"
+      ],
+      "explanation": "A video card needs the most power when a game loads. If the supply is too weak, the PC switches off, so {a} comes first. {b} would show as slow overheating over some minutes. {c} changes the picture and does not switch a PC off. {d} is about memory on the drive."
+    },
+    {
+      "domain": "d3",
+      "stem": "A company wants PCs that start only trusted software, and it wants to keep encryption keys in a chip inside each PC. Which TWO UEFI features should the technician enable? (Select TWO)",
+      "options": {
+        "a": "Secure Boot",
+        "b": "TPM",
+        "c": "Wake on LAN",
+        "d": "Hyper-Threading",
+        "e": "Boot password"
+      },
+      "answer": [
+        "a",
+        "b"
+      ],
+      "explanation": "{a} checks the signature of the startup software. {b} is the chip that keeps keys, for example for BitLocker. {c} starts a PC over the network. {d} lets one processor core do two jobs. {e} asks for a password at the start, but it does not check software or keep keys."
+    },
+    {
+      "domain": "d3",
+      "stem": "A print shop has a new printer that understands PostScript and PCL. The designers say that logos and thin lines look different from the file. The office uses the PCL driver. What should the technician do first?",
+      "options": {
+        "a": "Install the PostScript driver",
+        "b": "Replace the drum and the toner",
+        "c": "Enable duplex in the driver settings",
+        "d": "Move the printer to a print server"
+      },
+      "answer": [
+        "a"
+      ],
+      "explanation": "PostScript describes graphics exactly, so design work usually prints better with it, and {a} costs nothing. {b} helps with lines, spots or pale pages, and there are none. {c} prints on both sides. {d} changes how the users share the printer and not how it draws."
+    },
+    {
+      "domain": "d4",
+      "stem": "A developer has a laptop with Windows 11 and wants to try a program from an unknown source. The laptop must return to its old state in seconds after the test. Which solution fits best?",
+      "options": {
+        "a": "A VM with a snapshot",
+        "b": "A second user account",
+        "c": "A container on the server",
+        "d": "A new partition with GPT"
+      },
+      "answer": [
+        "a"
+      ],
+      "explanation": "{a} keeps the program inside the virtual machine, and the snapshot brings the old state back in seconds. With {b}, the program still runs on the real system. {c} shares the kernel of its host, and it does not give a separate Windows desktop. {d} needs a full second installation."
+    },
+    {
+      "domain": "d4",
+      "stem": "A small company wants to publish its own web application. It has two programmers and no administrator, and it does not want to install or update any operating system. Which cloud model fits?",
+      "options": {
+        "a": "PaaS",
+        "b": "SaaS",
+        "c": "IaaS",
+        "d": "VDI"
+      },
+      "answer": [
+        "a"
+      ],
+      "explanation": "With {a}, the company brings its code, and the provider looks after the servers and the operating system. {b} is a finished app from somebody else. With {c}, the company must update the operating system itself. {d} gives users a full desktop from a server."
+    },
+    {
+      "domain": "d4",
+      "stem": "A shop pays a cloud provider for each hour that a server runs. Before a sale the number of servers grows by itself, and after the sale it falls again. Which TWO cloud terms does this describe? (Select TWO)",
+      "options": {
+        "a": "Elasticity",
+        "b": "Metered utilization",
+        "c": "Multitenancy",
+        "d": "Community cloud",
+        "e": "File synchronization"
+      },
+      "answer": [
+        "a",
+        "b"
+      ],
+      "explanation": "The number of servers follows the demand, which is {a}. The shop pays for the hours that it uses, which is {b}. {c} means that several customers share one system. {d} is a cloud for organizations with the same needs. {e} keeps files equal on several devices."
+    },
+    {
+      "domain": "d5",
+      "stem": "A PC runs well for ten minutes, then the fan becomes loud, the programs become slow, and the PC switches off. After a break it starts again. What is the most likely cause?",
+      "options": {
+        "a": "Dust in the processor cooler",
+        "b": "A swollen network cable plug",
+        "c": "An empty battery on the board",
+        "d": "A wrong boot order in the BIOS"
+      },
+      "answer": [
+        "a"
+      ],
+      "explanation": "A processor that gets too hot first becomes slow and then switches the PC off. {a} is a typical reason. {b} only affects the network. {c} makes the date and time wrong. With {d}, the PC would not find its operating system at the start."
+    },
+    {
+      "domain": "d5",
+      "stem": "A desktop PC shows the date January 1 of an old year after each night without power. The user corrects it every morning, and websites show certificate errors until then. What should the technician replace?",
+      "options": {
+        "a": "The CR2032 battery",
+        "b": "The power supply",
+        "c": "The memory module",
+        "d": "The SATA data cable"
+      },
+      "answer": [
+        "a"
+      ],
+      "explanation": "{a} keeps the clock and the settings while the PC has no power. When it is empty, the date goes back, and certificates look invalid. {b} would cause power problems. {c} would cause crashes or beeps. {d} would make a drive disappear."
+    },
+    {
+      "domain": "d5",
+      "stem": "A user hears a regular click from an old hard drive. Large files open slowly, but the user can still see all folders. There is no backup. What should the technician do first?",
+      "options": {
+        "a": "Copy the important files",
+        "b": "Defragment the drive",
+        "c": "Run a full format",
+        "d": "Update the BIOS"
+      },
+      "answer": [
+        "a"
+      ],
+      "explanation": "A clicking drive can stop at any moment, so {a} comes before any repair. {b} makes the weak drive work hard for hours. {c} deletes the files that the user needs. {d} cannot repair a mechanical fault."
+    },
+    {
+      "domain": "d5",
+      "stem": "The picture on a monitor flashes and looks blue-green. The technician opens the monitor's own menu, and the menu is steady with normal white. What should the technician do next?",
+      "options": {
+        "a": "Check the video cable and its plugs",
+        "b": "Replace the backlight of the monitor",
+        "c": "Send the monitor back to the maker",
+        "d": "Lower the brightness in the menu"
+      },
+      "answer": [
+        "a"
+      ],
+      "explanation": "The monitor makes its menu without the PC. The menu is good, so the monitor is good, and the fault is before it. {a} is the simple first check. {b} and {c} repair a part that works. {d} changes only the light."
+    },
+    {
+      "domain": "d5",
+      "stem": "A customer brings a phone. The screen lifts at one side, and the back has a gap. The phone still works. What should the technician do?",
+      "options": {
+        "a": "Switch it off and treat it as a swollen battery",
+        "b": "Press the screen down and glue it to the frame",
+        "c": "Charge it to 100% and test the battery health",
+        "d": "Put it in the freezer for a short time to cool"
+      },
+      "answer": [
+        "a"
+      ],
+      "explanation": "A lifted screen with a gap is a sign of a swollen battery, which can catch fire, so {a} is right. {b} presses on the battery. {c} makes the danger larger. {d} brings water into the phone and does not make the battery safe."
+    },
+    {
+      "domain": "d5",
+      "stem": "Video calls in one office sound broken, although the internet speed test is good. A network test shows an average delay of 30 ms that jumps between 5 and 180 ms. What is the problem, and what helps?",
+      "options": {
+        "a": "Jitter: give voice priority with QoS",
+        "b": "Low bandwidth: buy a faster line",
+        "c": "Port flapping: change the DNS server",
+        "d": "Attenuation: use a longer patch cable"
+      },
+      "answer": [
+        "a"
+      ],
+      "explanation": "The delay changes all the time. This is jitter, and voice priority makes the flow even, so {a} is right. {b} does not agree with the good speed test. In {c}, port flapping means that a link goes up and down, and DNS has no effect on it. {d} makes a weak signal weaker."
+    },
+    {
+      "domain": "d5",
+      "stem": "A laser printer makes a small black spot on each page, always with the same distance between the spots. Pages from the printer's own menu have the spots too. What is the most likely cause?",
+      "options": {
+        "a": "A damaged drum or roller",
+        "b": "A wrong printer driver",
+        "c": "A frozen Print Spooler",
+        "d": "An empty toner cartridge"
+      },
+      "answer": [
+        "a"
+      ],
+      "explanation": "A round part touches the paper again and again, so damage on it repeats at the same distance. {a} is right. {b} gives strange characters. {c} stops all jobs. {d} makes the pages pale. The printer's own page also clears {b} and {c}, because it does not come from a PC."
+    },
+    {
+      "domain": "d5",
+      "stem": "A RAID 5 array with four drives sounds an alarm, and one drive light is orange. Users can still open all files. Which TWO actions should the technician take? (Select TWO)",
+      "options": {
+        "a": "Check that a current backup exists",
+        "b": "Replace the failed drive and let it rebuild",
+        "c": "Delete the array and create a new one",
+        "d": "Wait until a second drive shows an alarm",
+        "e": "Move the good drives to a different order"
+      },
+      "answer": [
+        "a",
+        "b"
+      ],
+      "explanation": "The array works, but it has no protection now. {a} protects the data if something goes wrong in the rebuild, and {b} brings the protection back. {c} deletes all files. With {d}, the second failure loses everything. {e} can make the array unreadable and repairs nothing."
+    }
+  ]
+}
