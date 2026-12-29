@@ -10,10 +10,15 @@ This is for the **current** exams, 220-1201 and 220-1202. The old ones, 220-1101
 
 ## Start here
 
-| Exam | Study guide | Cheat sheet | Practice | Download |
-|---|---|---|---|---|
-| [**Core 1**](./core-1/)<br>220-1201 | [Guide](./core-1/guide.md) | [Cheat sheet](./core-1/cheat-sheet.md) | [30 questions](./core-1/practice-questions.md) | [PDF](./downloads/core-1-study-guide.pdf) · [EPUB](./downloads/core-1-study-guide.epub) |
-| [**Core 2**](./core-2/)<br>220-1202 | [Guide](./core-2/guide.md) | [Cheat sheet](./core-2/cheat-sheet.md) | [30 questions](./core-2/practice-questions.md) | [PDF](./downloads/core-2-study-guide.pdf) · [EPUB](./downloads/core-2-study-guide.epub) |
+| Exam | Study guide | Cheat sheet | Practice |
+|---|---|---|---|
+| [**Core 1**](./core-1/)<br>220-1201 | [Guide](./core-1/guide.md) | [Sheet](./core-1/cheat-sheet.md) | [30 questions](./core-1/practice-questions.md) |
+| [**Core 2**](./core-2/)<br>220-1202 | [Guide](./core-2/guide.md) | [Sheet](./core-2/cheat-sheet.md) | [30 questions](./core-2/practice-questions.md) |
+
+**Download to read offline**
+
+- Core 1: [PDF](./downloads/core-1-study-guide.pdf) or [EPUB](./downloads/core-1-study-guide.epub)
+- Core 2: [PDF](./downloads/core-2-study-guide.pdf) or [EPUB](./downloads/core-2-study-guide.epub)
 
 If you like a timer and a score, download [`docs/index.html`](./docs/index.html) and open it in a browser. It has the same 60 questions as a practice test, and it works offline.
 
