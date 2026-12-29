@@ -66,11 +66,20 @@ A+ has performance-based questions, in which you do a task on the screen. Prepor
 <td width="25%" valign="top"><a href="https://preporato.com/lessons/phishing"><img src="./assets/lessons/phishing.webp" alt="Decide which messages are real" width="100%"><br><b>Spot the trick</b></a><br>Decide which messages are real</td>
 <td width="25%" valign="top"><a href="https://preporato.com/lessons/destroy-a-hard-drive"><img src="./assets/lessons/destroy-a-hard-drive.webp" alt="See what stays on a drive after each method" width="100%"><br><b>Destroy a drive</b></a><br>See what stays on a drive after each method</td>
 <td width="25%" valign="top"><a href="https://preporato.com/lessons/read-a-script"><img src="./assets/lessons/read-a-script.webp" alt="Find the problem before you run it" width="100%"><br><b>Read the script first</b></a><br>Find the problem before you run it</td>
-<td width="25%" valign="top"></td>
+<td width="25%" valign="top"><a href="https://preporato.com/lessons/comptia-a-plus"><b>All 78 lessons</b></a><br>34 for Core 1 and 44 for Core 2. The other 71 are part of Preporato Pro</td>
 </tr>
 </table>
 
-The tables in [Core 1](./core-1/README.md) and [Core 2](./core-2/README.md) show which lesson belongs to which objective.
+The tables in [Core 1](./core-1/README.md#all-27-objectives) and [Core 2](./core-2/README.md#all-36-objectives) link each lesson next to its objective.
+
+## Practice tests
+
+| | Free, in this repo | Paid, on Preporato |
+|---|---|---|
+| **Core 1** | [30 questions](./core-1/practice-questions.md) | [7 timed tests](https://preporato.com/certificates/a-plus-core-1#practice-tests): 560 questions, 35 of them performance-based |
+| **Core 2** | [30 questions](./core-2/practice-questions.md) | [7 timed tests](https://preporato.com/certificates/a-plus-core-2#practice-tests): 560 questions, 35 of them performance-based |
+
+Each paid test has 80 questions, an explanation for each answer and a score for each domain. You can try 15 questions of each exam there without an account. Buy the tests of one exam one time, or get Preporato Pro, which opens all 14 tests and all 78 lessons.
 
 ## How to study
 
